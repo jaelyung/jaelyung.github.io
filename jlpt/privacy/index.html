@@ -98,7 +98,7 @@
 
     .eyebrow {
       color: var(--muted);
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: .09em;
@@ -204,7 +204,7 @@
       padding-top: 22px;
       border-top: 1px solid var(--border);
       color: #999;
-      font-size: 12px;
+      font-size: 13px;
     }
 
     @media (max-width: 520px) {
@@ -233,7 +233,7 @@
   
       <header>
         <h1>개인정보 처리방침</h1>
-        <p class="updated">최종 업데이트: 2026년 10월 9일</p>
+        <p class="updated">최종 업데이트: 2026년 11월 12일</p>
       </header>
   
       <nav class="language-nav" aria-label="언어 선택">
@@ -262,9 +262,32 @@
       </p>
 
       <p>
-        학습 이력, 퀴즈 결과, 단어 암기 상태 등 앱의 학습 데이터는 사용자의 기기에
-        저장되며 개발자의 서버로 전송되지 않습니다.
+        학습 이력, 퀴즈 결과, 단어 암기 상태 등 학습 데이터는 기본적으로 기기에 저장됩니다. iOS에서 구매가 확인된 Pro 이용권을 사용하고 iCloud에 로그인한 경우 아래와 같이 학습 기록을 iCloud에도 자동으로 보관·동기화합니다. 아래 iCloud, App Store 구매, 위젯 사진 및 알림 안내는 해당 기능을 제공하는 iOS 앱에 적용됩니다.
       </p>
+
+      <h3>1.1. iCloud 학습 기록 보관(iOS)</h3>
+
+      <p>
+        단어 학습 진도, 정답·오답 및 학습 시간 기록, 복습 일정, 즐겨찾기, 오답 노트, 조사·가나 퀴즈 기록과 일부 학습 설정을 Apple CloudKit의 사용자 iCloud 비공개 데이터베이스에 저장합니다. 목적은 기록 보관과 같은 iCloud 계정을 사용하는 기기 간 복원·동기화입니다. 앱은 동기화 기록을 계정별로 구분하기 위해 CloudKit 계정 식별자를 기기에 저장하며, iCloud 비밀번호를 받지 않습니다. 학습 기록을 개발자가 운영하는 별도 서버로 전송하지 않습니다.
+      </p>
+
+      <p>
+        주간 구독이 끝나면 동기화를 중단하지만 기기와 기존 iCloud 기록은 자동 삭제하지 않습니다. Pro를 다시 이용하면 동기화가 재개될 수 있습니다. Apple이 운영하는 저장·처리 시설에서 정보가 처리되며 Apple의 정책과 사용자 iCloud 설정이 적용됩니다.
+      </p>
+
+      <h3>1.2. 앱 내 구매 및 구독(iOS)</h3>
+
+      <p>
+        결제는 Apple App Store와 StoreKit을 통해 처리됩니다. 앱은 이용권 제공·구매 복원·구독 상태 안내를 위해 상품 및 거래 식별자, 구매일, 만료일, 구매 취소·환불 여부, 갱신 여부와 갱신 가격·통화 등 구매 정보를 확인합니다. 개발자는 카드 번호나 은행 계좌 등 결제 수단 정보를 받지 않습니다. App Store의 거래 기록은 앱 삭제나 구독 해지만으로 삭제되지 않으며 Apple의 정책 및 법적 의무에 따라 보관됩니다.
+      </p>
+
+      <h3>1.3. 위젯 사진 및 알림(iOS)</h3>
+
+      <p>
+        사용자가 선택하거나 사진 접근을 허용한 사진은 위젯 배경 표시를 위해 기기에서 처리되며, 앱과 위젯이 공유하는 기기 저장 공간에 이미지 사본·캐시와 사진 식별자가 저장될 수 있습니다. 앱은 이 사진을 개발자 서버, 광고·분석 서비스 또는 학습 기록용 CloudKit 데이터베이스에 업로드하지 않습니다. iCloud 사진에 있는 원본을 표시할 때에는 Apple의 사진 서비스를 통해 다운로드할 수 있으며, 기기 백업은 사용자 시스템 설정에 따릅니다. 학습 알림은 사용자가 허용한 경우 기기에서 예약하는 로컬 알림이며, 알림 시간과 관련 설정은 기기에 저장됩니다.
+      </p>
+
+      <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a></p>
 
       <h3>2. 광고 서비스 및 제3자 서비스</h3>
 
@@ -319,6 +342,18 @@
         >Google 광고 관련 정책</a>에서 확인할 수 있습니다.
       </p>
 
+      <h3>2.1. 이용 통계 및 Firebase Analytics</h3>
+
+      <p>
+        iOS 앱은 기능 이용 현황과 학습 흐름 개선을 위해 Google Analytics for Firebase(Firebase Analytics)를 사용합니다. 온보딩·홈·업데이트 안내 화면의 이용, 학습 시작·완료·중단, 학습 모드·급수·예정 문제 수·응답 수 등의 이벤트를 전송합니다. SDK는 앱 인스턴스 식별자, 앱·기기·운영체제 정보와 세션·상호작용 정보 등을 자동으로 처리할 수 있습니다. 개발자는 Google이 제공하는 분석 도구에서 이용 통계를 확인합니다. 개별 단어별 정답·오답 기록이나 위젯 사진을 이 분석 이벤트의 매개변수로 전송하지 않습니다.
+      </p>
+
+      <p>
+        광고 동의 설정과 이용 통계 처리는 별개입니다. 현재 앱에는 이용 통계 수집만을 별도로 켜거나 끄는 설정이 없습니다. 분석 정보의 보관 기간은 Google Analytics 속성 설정 및 Google 정책에 따르며, 삭제에 관한 문의는 아래 개발자 이메일로 보낼 수 있습니다.
+      </p>
+
+      <p><a class="text-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 개인정보 보호 안내</a></p>
+
       <h3>3. 광고 개인화 및 사용자 선택</h3>
 
       <p>
@@ -344,23 +379,23 @@
       <h3>5. 개인정보의 보관, 삭제 및 국외 처리</h3>
 
       <p>
-        앱의 학습 데이터는 사용자가 앱을 삭제할 때까지 기기에 보관되며, 앱을 삭제하면
-        기기에 저장된 학습 데이터도 함께 삭제됩니다. 개발자가 직접 관리하는 서버에는
-        사용자의 학습 데이터나 개인 식별 정보를 저장하지 않습니다.
+        기기에 저장된 학습 데이터는 앱을 삭제하면 해당 기기에서 삭제됩니다. 앱 정리(오프로드)는 데이터 삭제와 다릅니다. iCloud 기록, 시스템 백업 및 Apple의 구매 기록은 별도로 남을 수 있습니다. 개발자는 학습 기록을 별도 운영 서버에 보관하지 않습니다.
       </p>
 
       <p>
-        Google Mobile Ads SDK가 처리하는 정보는 SDK가 작동하는 동안 네트워크를 통해
-        Google LLC 및 관련 서비스 제공자에게 자동으로 전송될 수 있으며, Google과
-        관련 서비스 제공자가 처리 시설을 운영하는 국가에서 처리될 수 있습니다.
-        처리 목적과 항목은 본 방침 제2조에 기재된 내용과 같으며, 보관 기간과 삭제 절차는
-        Google의 정책 및 관련 법령에 따릅니다.
+        iCloud에 보관된 기록은 앱 삭제나 Pro 구독 종료만으로 삭제되지 않습니다. 삭제하려면 이 앱을 사용하는 모든 기기에서 동기화를 멈추거나 앱을 삭제한 뒤, iOS 설정의 Apple 계정 &gt; iCloud &gt; 저장 공간 관리에서 이 앱의 데이터를 삭제하세요. 메뉴 이름과 제공 여부는 OS 버전에 따라 다를 수 있습니다. 동기화 중인 기기에 기록이 남아 있으면 다시 업로드될 수 있습니다. 해당 항목이 보이지 않거나 삭제에 도움이 필요하면 개발자에게 문의하세요.
       </p>
 
       <p>
-        Google이 처리하는 정보에 관한 권리 행사 및 삭제 요청은 Google의 개인정보 보호
-        도구와 개인정보처리방침을 통해 진행할 수 있습니다. 관련 안내가 필요한 경우
-        아래 이메일로 개발자에게 문의할 수 있습니다.
+        위젯 사진 설정의 ‘기본 배경 사용’으로 앱이 보관한 사진 사본과 캐시를 지울 수 있으며, 원본 사진은 삭제하지 않습니다. iOS 설정에서 사진·알림 권한을 변경하거나 철회할 수 있습니다.
+      </p>
+
+      <p>
+        Google Mobile Ads SDK와 Firebase Analytics가 처리하는 정보는 네트워크를 통해 Google LLC 및 관련 서비스 제공자에게 전송되고, 미국 등 Google과 제공자가 처리 시설을 운영하는 국가에서 처리될 수 있습니다. 처리 목적과 항목은 제2조와 제2.1조에 설명되어 있습니다. 보관과 삭제는 각 서비스 정책, Analytics 속성 설정 및 관련 법령에 따릅니다. 앱을 삭제해도 이미 전송된 정보가 즉시 삭제되는 것은 아닙니다.
+      </p>
+
+      <p>
+        Google이 처리하는 정보에 대한 권리 행사·삭제 요청은 Google의 개인정보 보호 도구를 이용하거나 아래 개발자 이메일로 문의할 수 있습니다. 앱 내 별도 회원 계정이 없으므로 요청 대상 기록을 식별하기 위한 최소한의 추가 정보가 필요할 수 있습니다. 문의 시 제공한 이메일과 문의 내용은 답변 및 권리 요청 처리에 사용됩니다.
       </p>
 
       <h3>6. 개인정보 처리방침의 변경</h3>
@@ -382,8 +417,8 @@
         상호: Pocketword<br />
         개인정보 보호책임자: Jaelyung Kim<br />
         이메일:
-        <a class="text-link" href="mailto:pocketword.cs@pocketword.site">
-          pocketword.cs@pocketword.site
+        <a class="text-link" href="mailto:jaekim7724@gmail.com">
+          jaekim7724@gmail.com
         </a>
       </p>
     </section>
@@ -393,7 +428,7 @@
     <section class="policy-section" id="en" lang="en">
       <h2>English</h2>
 
-      <p class="updated">Last updated: October 9, 2026</p>
+      <p class="updated">Last updated: November 12, 2026</p>
 
       <p>
         Pocketword (CEO: Jaelyung Kim) ("Developer") values the privacy
@@ -410,9 +445,32 @@
       </p>
 
       <p>
-        Learning data such as study history, quiz results, and word mastery status
-        is stored on your device and is not transmitted to the Developer's server.
+        Learning data, including study history, quiz results, and word mastery, is stored on your device by default. On iOS, a verified Pro purchase and an active iCloud account also enable automatic iCloud storage and synchronization as described below. The following iCloud, App Store purchase, widget photo, and notification disclosures apply to the iOS App where these features are offered.
       </p>
+
+      <h3>1.1. iCloud Learning Records (iOS)</h3>
+
+      <p>
+        Word progress, answer and study-time records, review schedules, favorites, wrong-answer notes, particle and kana quiz records, and certain learning preferences are stored in your private iCloud database using Apple CloudKit. This provides backup, restoration, and synchronization across devices using the same iCloud account. The App stores a CloudKit account identifier on your device to distinguish synchronization accounts; it does not receive your iCloud password. Learning records are not sent to a separate Developer-operated server.
+      </p>
+
+      <p>
+        When a weekly subscription ends, synchronization stops, but existing device and iCloud records are not automatically deleted. Synchronization may resume when you return to Pro. Apple processes this information in its storage and processing facilities, subject to its policies and your iCloud settings.
+      </p>
+
+      <h3>1.2. In-App Purchases and Subscriptions (iOS)</h3>
+
+      <p>
+        Apple App Store and StoreKit process payments. To provide access, restore purchases, and show subscription status, the App checks purchase information such as product and transaction identifiers, purchase and expiration dates, revocation or refund status, renewal status, and renewal price and currency. The Developer does not receive card numbers or bank account details. Uninstalling the App or cancelling a subscription does not delete App Store transaction records, which Apple retains under its policies and legal obligations.
+      </p>
+
+      <h3>1.3. Widget Photos and Notifications (iOS)</h3>
+
+      <p>
+        Photos you select or allow the App to access are processed on your device for widget backgrounds. Image copies, caches, and photo identifiers may be stored in device storage shared by the App and widget. The App does not upload these photos to a Developer-operated server, advertising or analytics services, or the learning-record CloudKit database. Displaying an original stored in iCloud Photos may require downloading it through Apple’s photo services; device backups follow your system settings. Study reminders are local notifications scheduled on your device with your permission, and their timing and related preferences are stored on your device.
+      </p>
+
+      <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></p>
 
       <h3>2. Advertising and Third-Party Services</h3>
 
@@ -470,6 +528,18 @@
         >Google's Advertising Policies</a>.
       </p>
 
+      <h3>2.1. Usage Statistics and Firebase Analytics</h3>
+
+      <p>
+        The iOS App uses Google Analytics for Firebase (Firebase Analytics) to understand feature usage and improve the learning experience. It sends events for onboarding, home and release-note views, study starts, completions and exits, and parameters such as learning mode, level, planned question count, and answer count. The SDK may automatically process app-instance identifiers, app, device and operating-system information, and session and interaction data. The Developer can view usage statistics through Google’s analytics tools. Individual word-level answer records and widget photos are not sent as parameters of these analytics events.
+      </p>
+
+      <p>
+        Advertising consent and usage analytics are separate. The current App does not offer a dedicated switch for analytics collection. Analytics retention follows the Google Analytics property settings and Google’s policies. You may contact the Developer by email below about deletion.
+      </p>
+
+      <p><a class="text-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase privacy information</a></p>
+
       <h3>3. Ad Personalization and User Choices</h3>
 
       <p>
@@ -496,25 +566,23 @@
       <h3>5. Data Retention, Deletion, and International Processing</h3>
 
       <p>
-        Learning data is retained on your device until you delete the App. Deleting
-        the App also deletes the learning data stored by the App on that device. The
-        Developer does not store users' learning data or personally identifiable
-        information on a Developer-operated server.
+        Deleting the App removes its learning data from that device. Offloading the App is different from deleting it. iCloud records, system backups, and Apple purchase records may remain separately. The Developer does not keep learning records on a separate Developer-operated server.
       </p>
 
       <p>
-        Information processed by the Google Mobile Ads SDK may be transmitted
-        automatically over a network to Google LLC and related service providers while
-        the SDK is operating. It may be processed in countries where Google and its
-        service providers operate processing facilities. The purposes and categories
-        of data are described in Section 2. Retention periods and deletion procedures
-        are governed by Google's policies and applicable law.
+        Uninstalling the App or ending a Pro subscription does not delete iCloud records. To delete them, first stop synchronization or remove the App on all devices using it, then delete this App’s data under Apple Account &gt; iCloud &gt; Manage Storage in iOS Settings. Menu names and availability vary by OS version. Records remaining on a device that is still synchronizing may be uploaded again. Contact the Developer if the App is not listed or you need help with deletion.
       </p>
 
       <p>
-        Requests concerning information processed by Google can be made through
-        Google's privacy tools and Privacy Policy. You may contact the Developer at
-        the email address below if you need assistance locating the relevant options.
+        Use “Use Default Background” in widget photo settings to delete photo copies and caches held by the App; original photos are not deleted. You can change or revoke photo and notification permissions in iOS Settings.
+      </p>
+
+      <p>
+        Google Mobile Ads SDK and Firebase Analytics information may be transmitted over a network to Google LLC and related service providers and processed in the United States and other countries where they operate facilities. Purposes and data categories are described in Sections 2 and 2.1. Retention and deletion follow service policies, Analytics property settings, and applicable law. Uninstalling the App does not immediately delete information already sent.
+      </p>
+
+      <p>
+        For rights or deletion requests concerning Google-processed information, use Google’s privacy tools or contact the Developer by email below. As the App has no separate user account, minimal additional information may be needed to identify the records concerned. Email addresses and messages you provide when contacting the Developer are used to respond and handle your request.
       </p>
 
       <h3>6. Changes to This Policy</h3>
@@ -536,8 +604,8 @@
         Company: Pocketword<br />
         Privacy Officer: Jaelyung Kim<br />
         Email:
-        <a class="text-link" href="mailto:pocketword.cs@pocketword.site">
-          pocketword.cs@pocketword.site
+        <a class="text-link" href="mailto:jaekim7724@gmail.com">
+          jaekim7724@gmail.com
         </a>
       </p>
     </section>
@@ -547,7 +615,7 @@
     <section class="policy-section" id="zh-cn" lang="zh-CN">
       <h2>简体中文</h2>
 
-      <p class="updated">最后更新：2026年10月9日</p>
+      <p class="updated">最后更新：2026年11月12日</p>
 
       <p>
         Pocketword（负责人：Jaelyung Kim，以下简称“开发者”）重视 JLPT口袋单词：掌上日语单词本
@@ -563,9 +631,32 @@
       </p>
 
       <p>
-        学习记录、测验结果及单词掌握状态等学习数据仅存储在您的设备上，
-        不会传输至开发者的服务器。
+        学习记录、测验结果及单词掌握状态等学习数据默认存储在您的设备上。在 iOS 上，购买经验证的 Pro 使用权并登录 iCloud 后，还会按照下述方式自动将学习记录保存至 iCloud 并同步。下述 iCloud、App Store 购买、组件照片及通知说明适用于提供相应功能的 iOS 应用。
       </p>
+
+      <h3>1.1. iCloud 学习记录（iOS）</h3>
+
+      <p>
+        单词进度、答题与学习时长记录、复习计划、收藏、错题笔记、助词及假名测验记录，以及部分学习设置，通过 Apple CloudKit 保存在您的 iCloud 私有数据库中，用于备份及使用同一 iCloud 账户的设备之间的恢复与同步。应用在设备上保存 CloudKit 账户标识符以区分同步账户，不会获取 iCloud 密码。学习记录不会发送至开发者单独运营的服务器。
+      </p>
+
+      <p>
+        每周订阅结束后同步会停止，但设备及 iCloud 上已有的记录不会自动删除。重新使用 Pro 后可能恢复同步。信息由 Apple 的存储与处理设施处理，适用 Apple 的政策及您的 iCloud 设置。
+      </p>
+
+      <h3>1.2. 应用内购买及订阅（iOS）</h3>
+
+      <p>
+        付款由 Apple App Store 和 StoreKit 处理。为提供使用权、恢复购买及显示订阅状态，应用会检查商品与交易标识符、购买及到期日期、撤销或退款状态、续订状态，以及续订价格和货币等购买信息。开发者不会获取银行卡号或银行账户信息。卸载应用或取消订阅不会删除 App Store 交易记录，Apple 依照其政策及法律义务保留这些记录。
+      </p>
+
+      <h3>1.3. 组件照片及通知（iOS）</h3>
+
+      <p>
+        您选择或授权访问的照片在设备上处理，用作组件背景。照片副本、缓存及照片标识符可能保存在应用与组件共享的设备存储空间中。应用不会将这些照片上传至开发者服务器、广告或分析服务，或学习记录的 CloudKit 数据库。显示 iCloud 照片中的原图时，可能通过 Apple 照片服务下载；设备备份遵循系统设置。学习提醒是经您许可后在设备上安排的本地通知，提醒时间及相关设置保存在设备上。
+      </p>
+
+      <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 隐私政策</a></p>
 
       <h3>2. 广告服务及第三方服务</h3>
 
@@ -619,6 +710,18 @@
         >Google 广告相关政策</a>。
       </p>
 
+      <h3>2.1. 使用统计及 Firebase Analytics</h3>
+
+      <p>
+        iOS 应用使用 Google Analytics for Firebase（Firebase Analytics）了解功能使用情况并改善学习体验。发送的事件包括引导、首页和更新说明的使用，以及学习开始、完成和中途退出；参数包括学习模式、级别、计划题数及回答数量。SDK 还可能自动处理应用实例标识符、应用、设备及操作系统信息，以及会话与交互数据。开发者通过 Google 分析工具查看使用统计。逐词答题记录及组件照片不会作为这些分析事件的参数发送。
+      </p>
+
+      <p>
+        广告同意设置与使用分析相互独立。当前应用没有单独控制分析收集的开关。分析信息的保留遵循 Google Analytics 属性设置及 Google 政策。有关删除的咨询可发送至下方开发者电子邮箱。
+      </p>
+
+      <p><a class="text-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 隐私说明</a></p>
+
       <h3>3. 广告个性化及用户选择</h3>
 
       <p>
@@ -641,20 +744,23 @@
       <h3>5. 数据保留、删除及跨境处理</h3>
 
       <p>
-        学习数据会保留在您的设备上，直至您删除本应用。删除本应用时，本应用存储在该
-        设备上的学习数据也会一并删除。开发者不会在其运营的服务器上存储用户的学习数据
-        或可用于识别个人身份的信息。
+        删除应用会移除该设备上的应用学习数据。“卸载 App”（保留数据）与删除应用不同。iCloud 记录、系统备份及 Apple 购买记录可能另行保留。开发者不会在单独运营的服务器上保存学习记录。
       </p>
 
       <p>
-        Google Mobile Ads SDK 运行期间，其处理的信息可能会通过网络自动传输给 Google LLC
-        及相关服务提供商，并可能在 Google 及其服务提供商运营数据处理设施的国家或地区进行处理。
-        处理目的和数据类别如本政策第2节所述；保留期限和删除程序依照 Google 的政策及适用法律执行。
+        删除应用或结束 Pro 订阅不会删除 iCloud 记录。如需删除，请先在所有使用本应用的设备上停止同步或删除应用，再前往 iOS 设置中的 Apple 账户 &gt; iCloud &gt; 管理存储空间，删除本应用的数据。菜单名称和可用性因系统版本而异。仍在同步的设备若保留记录，可能会再次上传。若列表中没有本应用或需要删除协助，请联系开发者。
       </p>
 
       <p>
-        对 Google 所处理信息提出的权利请求或删除请求，可通过 Google 的隐私工具和隐私权政策进行。
-        如需协助查找相关选项，您可以通过下方电子邮件联系开发者。
+        在组件照片设置中选择“使用默认背景”可删除应用保存的照片副本和缓存，不会删除原始照片。您可在 iOS 设置中更改或撤销照片及通知权限。
+      </p>
+
+      <p>
+        Google Mobile Ads SDK 和 Firebase Analytics 处理的信息可能通过网络传输给 Google LLC 及相关服务提供商，并在美国等其设有处理设施的国家或地区处理。目的及信息类别见第2节和第2.1节。保留与删除遵循服务政策、Analytics 属性设置及适用法律。删除应用不会立即删除已发送的信息。
+      </p>
+
+      <p>
+        有关 Google 所处理信息的权利或删除请求，可使用 Google 隐私工具或通过下方邮箱联系开发者。由于应用没有独立用户账户，可能需要最少量的额外信息来识别相关记录。您联系开发者时提供的电子邮箱和消息内容用于回复及处理请求。
       </p>
 
       <h3>6. 本政策的变更</h3>
@@ -674,8 +780,8 @@
         公司名称：Pocketword<br />
         隐私负责人：Jaelyung Kim<br />
         电子邮件：
-        <a class="text-link" href="mailto:pocketword.cs@pocketword.site">
-          pocketword.cs@pocketword.site
+        <a class="text-link" href="mailto:jaekim7724@gmail.com">
+          jaekim7724@gmail.com
         </a>
       </p>
     </section>
@@ -685,7 +791,7 @@
     <section class="policy-section" id="zh-tw" lang="zh-TW">
       <h2>繁體中文</h2>
 
-      <p class="updated">最後更新：2026年10月9日</p>
+      <p class="updated">最後更新：2026年11月12日</p>
 
       <p>
         Pocketword（負責人：Jaelyung Kim，以下簡稱「開發者」）重視 JLPT 口袋單字：日文學習與日檢
@@ -701,9 +807,32 @@
       </p>
 
       <p>
-        學習紀錄、測驗結果及單字掌握狀態等學習資料僅儲存在您的裝置上，
-        不會傳送至開發者的伺服器。
+        學習紀錄、測驗結果及單字掌握狀態等學習資料預設儲存在您的裝置上。在 iOS 上，購買經驗證的 Pro 使用權並登入 iCloud 後，也會依照下述方式自動將學習紀錄儲存至 iCloud 並同步。下述 iCloud、App Store 購買、小工具照片及通知說明適用於提供相應功能的 iOS 應用程式。
       </p>
+
+      <h3>1.1. iCloud 學習紀錄（iOS）</h3>
+
+      <p>
+        單字進度、答題與學習時間紀錄、複習排程、收藏、錯題筆記、助詞及假名測驗紀錄，以及部分學習設定，透過 Apple CloudKit 儲存在您的 iCloud 私人資料庫中，用於備份及使用同一 iCloud 帳號的裝置之間的還原與同步。應用程式在裝置上儲存 CloudKit 帳號識別碼以區分同步帳號，不會取得 iCloud 密碼。學習紀錄不會傳送至開發者另外營運的伺服器。
+      </p>
+
+      <p>
+        每週訂閱結束後同步會停止，但裝置及 iCloud 上既有的紀錄不會自動刪除。重新使用 Pro 後可能恢復同步。資訊由 Apple 的儲存與處理設施處理，適用 Apple 的政策及您的 iCloud 設定。
+      </p>
+
+      <h3>1.2. App 內購買及訂閱（iOS）</h3>
+
+      <p>
+        付款由 Apple App Store 和 StoreKit 處理。為提供使用權、回復購買及顯示訂閱狀態，應用程式會檢查商品與交易識別碼、購買及到期日期、撤銷或退款狀態、續訂狀態，以及續訂價格和貨幣等購買資訊。開發者不會取得信用卡號或銀行帳戶資料。刪除應用程式或取消訂閱不會刪除 App Store 交易紀錄，Apple 依照其政策及法律義務保留這些紀錄。
+      </p>
+
+      <h3>1.3. 小工具照片及通知（iOS）</h3>
+
+      <p>
+        您選擇或授權存取的照片在裝置上處理，用作小工具背景。照片副本、快取及照片識別碼可能儲存在應用程式與小工具共用的裝置儲存空間中。應用程式不會將這些照片上傳至開發者伺服器、廣告或分析服務，或學習紀錄的 CloudKit 資料庫。顯示 iCloud 照片中的原圖時，可能透過 Apple 照片服務下載；裝置備份遵循系統設定。學習提醒是經您許可後在裝置上排程的本機通知，提醒時間及相關設定儲存在裝置上。
+      </p>
+
+      <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 隱私權政策</a></p>
 
       <h3>2. 廣告服務及第三方服務</h3>
 
@@ -757,6 +886,18 @@
         >Google 廣告相關政策</a>。
       </p>
 
+      <h3>2.1. 使用統計及 Firebase Analytics</h3>
+
+      <p>
+        iOS 應用程式使用 Google Analytics for Firebase（Firebase Analytics）了解功能使用情況並改善學習體驗。傳送的事件包括導覽、首頁和更新說明的使用，以及學習開始、完成和中途離開；參數包括學習模式、級別、預計題數及回答數量。SDK 也可能自動處理應用程式執行個體識別碼、應用程式、裝置及作業系統資訊，以及工作階段與互動資料。開發者透過 Google 分析工具查看使用統計。逐字答題紀錄及小工具照片不會作為這些分析事件的參數傳送。
+      </p>
+
+      <p>
+        廣告同意設定與使用分析相互獨立。目前應用程式沒有單獨控制分析收集的開關。分析資訊的保留遵循 Google Analytics 資源設定及 Google 政策。有關刪除的諮詢可寄至下方開發者電子郵件。
+      </p>
+
+      <p><a class="text-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 隱私說明</a></p>
+
       <h3>3. 廣告個人化及使用者選擇</h3>
 
       <p>
@@ -779,20 +920,23 @@
       <h3>5. 資料保留、刪除及跨境處理</h3>
 
       <p>
-        學習資料會保留在您的裝置上，直到您刪除本應用程式。刪除本應用程式時，本應用程式
-        儲存在該裝置上的學習資料也會一併刪除。開發者不會在其營運的伺服器上儲存使用者的
-        學習資料或可用於識別個人身分的資訊。
+        刪除應用程式會移除該裝置上的應用程式學習資料。「卸載 App」（保留資料）與刪除應用程式不同。iCloud 紀錄、系統備份及 Apple 購買紀錄可能另行保留。開發者不會在另外營運的伺服器上儲存學習紀錄。
       </p>
 
       <p>
-        Google Mobile Ads SDK 運作期間，其處理的資訊可能會透過網路自動傳送給 Google LLC
-        及相關服務供應商，並可能在 Google 及其服務供應商營運資料處理設施的國家或地區進行處理。
-        處理目的和資料類別如本政策第2節所述；保留期間和刪除程序依照 Google 的政策及適用法律執行。
+        刪除應用程式或結束 Pro 訂閱不會刪除 iCloud 紀錄。如需刪除，請先在所有使用本應用程式的裝置上停止同步或刪除應用程式，再前往 iOS 設定中的 Apple 帳號 &gt; iCloud &gt; 管理儲存空間，刪除本應用程式的資料。選單名稱和可用性因系統版本而異。仍在同步的裝置若保留紀錄，可能會再次上傳。若清單中沒有本應用程式或需要刪除協助，請聯絡開發者。
       </p>
 
       <p>
-        對 Google 所處理資訊提出的權利請求或刪除請求，可透過 Google 的隱私工具和隱私權政策進行。
-        如需協助尋找相關選項，您可以透過下方電子郵件聯絡開發者。
+        在小工具照片設定中選擇「使用預設背景」可刪除應用程式儲存的照片副本和快取，不會刪除原始照片。您可在 iOS 設定中更改或撤銷照片及通知權限。
+      </p>
+
+      <p>
+        Google Mobile Ads SDK 和 Firebase Analytics 處理的資訊可能透過網路傳送給 Google LLC 及相關服務供應商，並在美國等其設有處理設施的國家或地區處理。目的及資訊類別見第2節和第2.1節。保留與刪除遵循服務政策、Analytics 資源設定及適用法律。刪除應用程式不會立即刪除已傳送的資訊。
+      </p>
+
+      <p>
+        有關 Google 所處理資訊的權利或刪除請求，可使用 Google 隱私工具或透過下方電子郵件聯絡開發者。由於應用程式沒有獨立使用者帳號，可能需要最少量的額外資訊來識別相關紀錄。您聯絡開發者時提供的電子郵件和訊息內容用於回覆及處理請求。
       </p>
 
       <h3>6. 本政策的變更</h3>
@@ -812,8 +956,8 @@
         公司名稱：Pocketword<br />
         隱私權負責人：Jaelyung Kim<br />
         電子郵件：
-        <a class="text-link" href="mailto:pocketword.cs@pocketword.site">
-          pocketword.cs@pocketword.site
+        <a class="text-link" href="mailto:jaekim7724@gmail.com">
+          jaekim7724@gmail.com
         </a>
       </p>
     </section>
@@ -823,7 +967,7 @@
     <section class="policy-section" id="vi" lang="vi">
       <h2>Tiếng Việt</h2>
 
-      <p class="updated">Cập nhật lần cuối: ngày 9 tháng 10 năm 2026</p>
+      <p class="updated">Cập nhật lần cuối: ngày 12 tháng 11 năm 2026</p>
 
       <p>
         Pocketword (người đại diện: Jaelyung Kim, sau đây gọi là “Nhà phát triển”) coi trọng
@@ -841,9 +985,32 @@
       </p>
 
       <p>
-        Dữ liệu học tập như lịch sử học, kết quả bài kiểm tra và trạng thái ghi nhớ từ
-        được lưu trên thiết bị của bạn và không được truyền đến máy chủ của Nhà phát triển.
+        Dữ liệu học tập như lịch sử học, kết quả bài kiểm tra và trạng thái ghi nhớ từ mặc định được lưu trên thiết bị. Trên iOS, khi giao dịch Pro được xác minh và bạn đăng nhập iCloud, bản ghi học tập cũng được tự động lưu và đồng bộ với iCloud như mô tả dưới đây. Các nội dung về iCloud, giao dịch App Store, ảnh tiện ích và thông báo dưới đây áp dụng cho ứng dụng iOS có các tính năng này.
       </p>
+
+      <h3>1.1. Bản ghi học tập trên iCloud (iOS)</h3>
+
+      <p>
+        Tiến độ từ vựng, bản ghi trả lời và thời gian học, lịch ôn tập, mục yêu thích, sổ từ sai, bản ghi bài kiểm tra trợ từ và kana cùng một số tùy chọn học tập được lưu trong cơ sở dữ liệu iCloud riêng tư của bạn bằng Apple CloudKit. Mục đích là sao lưu, khôi phục và đồng bộ giữa các thiết bị dùng cùng tài khoản iCloud. Ứng dụng lưu mã định danh tài khoản CloudKit trên thiết bị để phân biệt các tài khoản đồng bộ; ứng dụng không nhận mật khẩu iCloud. Bản ghi học tập không được gửi đến máy chủ riêng do Nhà phát triển vận hành.
+      </p>
+
+      <p>
+        Khi đăng ký theo tuần kết thúc, việc đồng bộ dừng lại nhưng các bản ghi trên thiết bị và iCloud không tự động bị xóa. Đồng bộ có thể tiếp tục khi bạn sử dụng Pro trở lại. Apple xử lý thông tin tại các cơ sở lưu trữ và xử lý của mình theo chính sách của Apple và cài đặt iCloud của bạn.
+      </p>
+
+      <h3>1.2. Mua hàng trong ứng dụng và đăng ký (iOS)</h3>
+
+      <p>
+        Apple App Store và StoreKit xử lý thanh toán. Để cấp quyền sử dụng, khôi phục giao dịch và hiển thị trạng thái đăng ký, ứng dụng kiểm tra thông tin như mã sản phẩm và giao dịch, ngày mua và hết hạn, trạng thái thu hồi hoặc hoàn tiền, trạng thái gia hạn, giá và tiền tệ gia hạn. Nhà phát triển không nhận số thẻ hoặc thông tin tài khoản ngân hàng. Xóa ứng dụng hoặc hủy đăng ký không xóa bản ghi giao dịch App Store; Apple lưu giữ chúng theo chính sách và nghĩa vụ pháp lý của mình.
+      </p>
+
+      <h3>1.3. Ảnh tiện ích và thông báo (iOS)</h3>
+
+      <p>
+        Ảnh bạn chọn hoặc cho phép truy cập được xử lý trên thiết bị để làm nền tiện ích. Bản sao ảnh, bộ nhớ đệm và mã định danh ảnh có thể được lưu trong vùng lưu trữ thiết bị dùng chung giữa ứng dụng và tiện ích. Ứng dụng không tải các ảnh này lên máy chủ của Nhà phát triển, dịch vụ quảng cáo hoặc phân tích, hay cơ sở dữ liệu CloudKit dành cho học tập. Khi hiển thị ảnh gốc trong Ảnh iCloud, ảnh có thể được tải xuống qua dịch vụ ảnh của Apple; sao lưu thiết bị tuân theo cài đặt hệ thống. Lời nhắc học là thông báo cục bộ được lên lịch trên thiết bị khi bạn cho phép; thời gian và tùy chọn liên quan được lưu trên thiết bị.
+      </p>
+
+      <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư Apple</a></p>
 
       <h3>2. Dịch vụ quảng cáo và dịch vụ của bên thứ ba</h3>
 
@@ -900,6 +1067,18 @@
         >chính sách của Google liên quan đến quảng cáo</a>.
       </p>
 
+      <h3>2.1. Thống kê sử dụng và Firebase Analytics</h3>
+
+      <p>
+        Ứng dụng iOS dùng Google Analytics for Firebase (Firebase Analytics) để hiểu cách sử dụng tính năng và cải thiện trải nghiệm học. Các sự kiện gồm sử dụng màn hình hướng dẫn, trang chủ và ghi chú cập nhật, bắt đầu, hoàn thành hoặc thoát buổi học; tham số gồm chế độ học, cấp độ, số câu dự kiến và số câu trả lời. SDK có thể tự động xử lý mã định danh phiên bản cài đặt ứng dụng, thông tin ứng dụng, thiết bị, hệ điều hành, phiên sử dụng và tương tác. Nhà phát triển xem thống kê qua công cụ phân tích của Google. Bản ghi trả lời của từng từ và ảnh tiện ích không được gửi làm tham số cho các sự kiện phân tích này.
+      </p>
+
+      <p>
+        Lựa chọn đồng ý quảng cáo và phân tích sử dụng là hai việc riêng biệt. Ứng dụng hiện không có công tắc riêng để bật hoặc tắt việc thu thập phân tích. Thời hạn lưu giữ tuân theo cài đặt thuộc tính Google Analytics và chính sách Google. Bạn có thể gửi câu hỏi về việc xóa dữ liệu đến email của Nhà phát triển bên dưới.
+      </p>
+
+      <p><a class="text-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Thông tin quyền riêng tư Firebase</a></p>
+
       <h3>3. Cá nhân hóa quảng cáo và lựa chọn của người dùng</h3>
 
       <p>
@@ -926,23 +1105,23 @@
       <h3>5. Lưu giữ, xóa và xử lý dữ liệu ở nước ngoài</h3>
 
       <p>
-        Dữ liệu học tập được lưu trên thiết bị của bạn cho đến khi bạn xóa Ứng dụng. Việc xóa Ứng dụng
-        cũng sẽ xóa dữ liệu học tập do Ứng dụng lưu trên thiết bị đó. Nhà phát triển không lưu dữ liệu
-        học tập hoặc thông tin nhận dạng cá nhân của người dùng trên máy chủ do Nhà phát triển vận hành.
+        Xóa ứng dụng sẽ xóa dữ liệu học tập của ứng dụng trên thiết bị đó. Gỡ bỏ ứng dụng nhưng giữ dữ liệu khác với xóa ứng dụng. Bản ghi iCloud, bản sao lưu hệ thống và bản ghi mua hàng Apple có thể vẫn được lưu riêng. Nhà phát triển không lưu bản ghi học tập trên máy chủ riêng do mình vận hành.
       </p>
 
       <p>
-        Trong khi Google Mobile Ads SDK hoạt động, thông tin do SDK xử lý có thể tự động được truyền qua
-        mạng đến Google LLC và các nhà cung cấp dịch vụ có liên quan. Thông tin có thể được xử lý tại các
-        quốc gia nơi Google và các nhà cung cấp dịch vụ của Google vận hành cơ sở xử lý. Mục đích xử lý và
-        các loại dữ liệu được mô tả tại Mục 2. Thời hạn lưu giữ và quy trình xóa tuân theo chính sách của
-        Google và pháp luật hiện hành.
+        Xóa ứng dụng hoặc kết thúc đăng ký Pro không xóa bản ghi iCloud. Để xóa, trước tiên hãy dừng đồng bộ hoặc xóa ứng dụng trên mọi thiết bị sử dụng ứng dụng, rồi xóa dữ liệu ứng dụng tại Tài khoản Apple &gt; iCloud &gt; Quản lý dung lượng trong Cài đặt iOS. Tên và sự hiện diện của menu tùy phiên bản hệ điều hành. Bản ghi còn trên thiết bị đang đồng bộ có thể được tải lên lại. Hãy liên hệ Nhà phát triển nếu không thấy ứng dụng trong danh sách hoặc cần hỗ trợ xóa.
       </p>
 
       <p>
-        Yêu cầu thực hiện quyền hoặc xóa thông tin do Google xử lý có thể được gửi thông qua các công cụ
-        bảo mật và Chính sách quyền riêng tư của Google. Nếu cần hỗ trợ tìm các tùy chọn liên quan,
-        bạn có thể liên hệ với Nhà phát triển theo địa chỉ email bên dưới.
+        Chọn “Dùng nền mặc định” trong cài đặt ảnh tiện ích để xóa bản sao và bộ nhớ đệm ảnh do ứng dụng lưu; ảnh gốc không bị xóa. Bạn có thể thay đổi hoặc thu hồi quyền ảnh và thông báo trong Cài đặt iOS.
+      </p>
+
+      <p>
+        Thông tin do Google Mobile Ads SDK và Firebase Analytics xử lý có thể được gửi qua mạng đến Google LLC và các nhà cung cấp liên quan, rồi được xử lý tại Hoa Kỳ và các quốc gia nơi họ có cơ sở xử lý. Mục đích và loại thông tin được nêu tại Mục 2 và 2.1. Việc lưu giữ và xóa tuân theo chính sách dịch vụ, cài đặt thuộc tính Analytics và pháp luật hiện hành. Xóa ứng dụng không xóa ngay thông tin đã gửi.
+      </p>
+
+      <p>
+        Đối với yêu cầu thực hiện quyền hoặc xóa thông tin Google xử lý, hãy dùng công cụ quyền riêng tư của Google hoặc liên hệ Nhà phát triển qua email bên dưới. Vì ứng dụng không có tài khoản người dùng riêng, có thể cần thêm thông tin tối thiểu để xác định bản ghi liên quan. Địa chỉ email và nội dung bạn gửi khi liên hệ được dùng để trả lời và xử lý yêu cầu.
       </p>
 
       <h3>6. Thay đổi đối với Chính sách này</h3>
@@ -964,8 +1143,8 @@
         Tên công ty: Pocketword<br />
         Người phụ trách quyền riêng tư: Jaelyung Kim<br />
         Email:
-        <a class="text-link" href="mailto:pocketword.cs@pocketword.site">
-          pocketword.cs@pocketword.site
+        <a class="text-link" href="mailto:jaekim7724@gmail.com">
+          jaekim7724@gmail.com
         </a>
       </p>
     </section>
@@ -977,11 +1156,11 @@
   <script>
     const languageLinks = document.querySelectorAll(".language-nav a");
     const titles = {
-      ko: ["개인정보 처리방침", "JLPT 포켓 단어: 내 손안의 일본어 단어장 개인정보 처리방침", "최종 업데이트: 2026년 10월 9일", "ko", "JLPT 포켓 단어: 내 손안의 일본어 단어장"],
-      en: ["Privacy Policy", "JLPT Pocket Word Privacy Policy", "Last updated: October 9, 2026", "en", "JLPT Pocket Word"],
-      "zh-cn": ["隐私政策", "JLPT口袋单词：掌上日语单词本 隐私政策", "最后更新：2026年10月9日", "zh-CN", "JLPT口袋单词：掌上日语单词本"],
-      "zh-tw": ["隱私權政策", "JLPT 口袋單字：日文學習與日檢 隱私權政策", "最後更新：2026年10月9日", "zh-TW", "JLPT 口袋單字：日文學習與日檢"],
-      vi: ["Chính sách quyền riêng tư", "Chính sách quyền riêng tư của JLPT Pocket Word: Tiếng Nhật", "Cập nhật lần cuối: ngày 9 tháng 10 năm 2026", "vi", "JLPT Pocket Word: Tiếng Nhật"]
+      ko: ["개인정보 처리방침", "JLPT 포켓 단어: 내 손안의 일본어 단어장 개인정보 처리방침", "최종 업데이트: 2026년 11월 12일", "ko", "JLPT 포켓 단어: 내 손안의 일본어 단어장"],
+      en: ["Privacy Policy", "JLPT Pocket Word Privacy Policy", "Last updated: November 12, 2026", "en", "JLPT Pocket Word"],
+      "zh-cn": ["隐私政策", "JLPT口袋单词：掌上日语单词本 隐私政策", "最后更新：2026年11月12日", "zh-CN", "JLPT口袋单词：掌上日语单词本"],
+      "zh-tw": ["隱私權政策", "JLPT 口袋單字：日文學習與日檢 隱私權政策", "最後更新：2026年11月12日", "zh-TW", "JLPT 口袋單字：日文學習與日檢"],
+      vi: ["Chính sách quyền riêng tư", "Chính sách quyền riêng tư của JLPT Pocket Word: Tiếng Nhật", "Cập nhật lần cuối: ngày 12 tháng 11 năm 2026", "vi", "JLPT Pocket Word: Tiếng Nhật"]
     };
     const policyHeader = document.querySelector(".policy-header");
     function syncHeaderHeight() {
