@@ -406,7 +406,7 @@ def page(locale, d):
 <body>
   <header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span>Pocket Word</a>
-    <div class="header-actions"><a href="#download">{e(d['download'])}</a><a href="#features">{e(d['nav_features'])}</a><a href="#apps">{e(d['nav_apps'])}</a><a href="#company">{e(d['nav_company'])}</a>
+    <div class="header-actions"><a href="#download">{e(d['download'])}</a><a href="#features">{e(d['nav_features'])}</a><a href="#company">{e(d['nav_company'])}</a>
       <nav class="language-nav" aria-label="Language">{language_links}</nav>
     </div>
   </div></header>
@@ -429,13 +429,6 @@ def page(locale, d):
     <section class="gallery-section" id="hsk-preview"><div class="wrap">
       <div class="section-head"><div class="eyebrow">HSK Pocket Word</div><h2>{e(d['hsk_gallery_title'])}</h2><p>{e(d['hsk_gallery_intro'])}</p></div>
       <div class="gallery gallery-five">{hsk_shots}</div>
-    </div></section>
-    <section id="apps"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">{e(d['apps_eyebrow'])}</div><h2>{e(d['apps_title'])}</h2><p>{e(d['apps_intro'])}</p></div>
-      <div class="app-grid">
-        <article class="app-card"><div class="app-card-head"><img src="/jlpt-pocket-word.png" width="66" height="66" loading="lazy" alt=""><h3>{e(d['jlpt_name'])}</h3></div><p>{e(d['jlpt_copy'])}</p><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a><a class="button secondary" href="{JLPT_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></article>
-        <article class="app-card"><div class="app-card-head"><img src="/hsk-pocket-word.png" width="66" height="66" loading="lazy" alt=""><h3>{e(d['hsk_name'])}</h3></div><p>{e(d['hsk_copy'])}</p><a class="button secondary" href="{HSK}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a><a class="button secondary" href="{HSK_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></article>
-      </div>
     </div></section>
     <section class="faq-section"><div class="wrap">
       <div class="section-head"><div class="eyebrow">{e(d['faq_eyebrow'])}</div><h2>{e(d['faq_title'])}</h2></div>
