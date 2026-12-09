@@ -3,3 +3,15 @@
 /* Keep Korean words together; wrap long URLs only when needed. */
 :lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 :lang(en),:lang(vi),:lang(zh){word-break:normal;overflow-wrap:anywhere}
+
+/* Full iPhone artwork: keep the headlines visible and let previews scroll. */
+.hero-art{height:auto;gap:16px;padding:16px 0 28px}
+.hero-art img{width:calc((100% - 16px)/2);height:auto;border-radius:18px;filter:none;box-shadow:0 20px 40px #172b5926;transform:translateY(-10px)}
+.hero-art img+img{height:auto;margin-left:0;transform:translateY(22px)}
+.gallery-jlpt{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:8px 2px 24px;scrollbar-color:#9cafd0 #edf2fa;scrollbar-width:thin}
+.gallery-jlpt:focus-visible{outline:3px solid #ff9c36;outline-offset:5px}
+.gallery-jlpt .shot{flex:0 0 29%;scroll-snap-align:start}
+.gallery-jlpt .shot img{border-radius:18px;filter:none;box-shadow:0 8px 20px #172b5914}
+.gallery-jlpt .shot figcaption{font-size:14px;text-align:left;margin-top:14px}
+@media(max-width:850px){.hero-art{width:min(100%,520px);margin:auto}.gallery-jlpt .shot{flex-basis:40%}}
+@media(max-width:580px){.hero-art{gap:12px}.hero-art img{width:calc((100% - 12px)/2);border-radius:12px}.gallery-jlpt{gap:16px}.gallery-jlpt .shot{flex-basis:76%}.gallery-jlpt .shot img{border-radius:14px}}

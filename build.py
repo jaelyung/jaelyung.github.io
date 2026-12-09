@@ -27,8 +27,8 @@ LOCALES = {
             ("Find and hear words", "Search the vocabulary list, view readings and example sentences, save favorites, and play pronunciation."),
         ],
         "gallery_eyebrow": "Inside the app", "gallery_title": "See the study flow",
-        "gallery_intro": "Localized iPhone previews of JLPT Pocket Word, from your level dashboard to daily reminders.",
-        "shots": ["Level dashboard", "Vocabulary quiz", "Review missed words", "Searchable vocabulary", "Word details", "Daily reminder"],
+        "gallery_intro": "Explore review, widgets, word radio, and more in these iPhone previews. Scroll sideways to see every screen.",
+        "shots": ["Review missed words", "Home Screen widgets", "Word radio", "JLPT level progress", "Examples and word details", "Study reminders"],
         "hsk_gallery_title": "HSK Pocket Word in action", "hsk_gallery_intro": "Study Chinese vocabulary across HSK levels, search by Hanzi or pinyin, and revisit words with examples and audio.",
         "hsk_shots": ["Vocabulary quiz", "HSK level progress", "Search by Hanzi or pinyin", "Word details", "Daily reminder"],
         "apps_eyebrow": "Our apps", "apps_title": "Choose what you're learning",
@@ -61,8 +61,8 @@ LOCALES = {
             ("검색과 발음 듣기", "단어장 검색, 읽기와 예문 확인, 즐겨찾기, 발음 듣기로 단어를 익혀 보세요."),
         ],
         "gallery_eyebrow": "앱 미리보기", "gallery_title": "학습 화면 살펴보기",
-        "gallery_intro": "레벨별 학습 현황부터 매일 알림까지, JLPT 포켓 단어: 내 손안의 일본어 단어장의 한국어 화면입니다.",
-        "shots": ["레벨별 학습 현황", "단어 퀴즈", "틀린 단어 복습", "단어장 검색", "단어 상세", "매일 학습 알림"],
+        "gallery_intro": "오답 복습부터 위젯, 단어 라디오까지 새로워진 iPhone 화면을 살펴보세요. 가로로 넘기면 모든 이미지를 볼 수 있어요.",
+        "shots": ["오답 복습", "홈 화면 위젯", "단어 라디오", "JLPT 레벨별 학습", "예문과 단어 상세", "학습 알림"],
         "hsk_gallery_title": "HSK 포켓 단어 미리보기", "hsk_gallery_intro": "HSK 레벨별 중국어 단어를 공부하고, 한자·병음으로 검색하며, 예문과 발음을 확인하세요.",
         "hsk_shots": ["단어 퀴즈", "HSK 레벨별 학습", "한자·병음 검색", "단어 상세", "매일 학습 알림"],
         "apps_eyebrow": "Pocket Word 앱", "apps_title": "배우고 싶은 언어를 고르세요",
@@ -99,8 +99,8 @@ LOCALES = {
             ("查词与听发音", "搜索词汇、查看读音和例句、收藏单词，并播放发音。"),
         ],
         "gallery_eyebrow": "应用预览", "gallery_title": "看看学习过程",
-        "gallery_intro": "以下是 JLPT口袋单词：掌上日语单词本的简体中文 iPhone 预览图。",
-        "shots": ["级别学习进度", "词汇测验", "复习错题", "搜索词汇", "单词详情", "每日提醒"],
+        "gallery_intro": "通过 iPhone 预览图了解错词复习、小组件、单词电台等功能。横向滚动即可查看全部图片。",
+        "shots": ["错词复习", "主屏幕小组件", "单词电台", "JLPT 级别进度", "例句与单词详情", "学习提醒"],
         "hsk_gallery_title": "HSK Pocket Word 应用预览", "hsk_gallery_intro": "按 HSK 级别学习汉语词汇，按汉字或拼音搜索，并通过例句和发音复习。预览图为英文界面。",
         "hsk_shots": ["词汇测验", "HSK 级别进度", "汉字或拼音搜索", "单词详情", "每日提醒"],
         "apps_eyebrow": "Pocket Word 应用", "apps_title": "选择你要学习的语言",
@@ -133,8 +133,8 @@ LOCALES = {
             ("查字與聽發音", "搜尋單字、查看讀音與例句、加入最愛，並播放發音。"),
         ],
         "gallery_eyebrow": "應用程式預覽", "gallery_title": "看看學習流程",
-        "gallery_intro": "以下是 JLPT 口袋單字：日文學習與日檢的繁體中文（台灣）iPhone 預覽圖。",
-        "shots": ["級別學習進度", "單字測驗", "複習錯題", "搜尋單字", "單字詳情", "每日提醒"],
+        "gallery_intro": "透過 iPhone 預覽圖了解錯題複習、小工具、單字電台等功能。橫向捲動即可查看所有圖片。",
+        "shots": ["錯題複習", "主畫面小工具", "單字電台", "JLPT 級別進度", "例句與單字詳情", "學習提醒"],
         "hsk_gallery_title": "HSK Pocket Word 應用程式預覽", "hsk_gallery_intro": "按 HSK 級別學習中文單字，以漢字或拼音搜尋，並透過例句與發音複習。預覽圖為英文介面。",
         "hsk_shots": ["單字測驗", "HSK 級別進度", "漢字或拼音搜尋", "單字詳情", "每日提醒"],
         "apps_eyebrow": "Pocket Word 應用程式", "apps_title": "選擇你想學的語言",
@@ -167,8 +167,8 @@ LOCALES = {
             ("Tra từ và nghe phát âm", "Tìm từ, xem cách đọc và câu ví dụ, lưu từ yêu thích và nghe phát âm."),
         ],
         "gallery_eyebrow": "Xem trước ứng dụng", "gallery_title": "Khám phá quá trình học",
-        "gallery_intro": "Ảnh xem trước JLPT Pocket Word: Tiếng Nhật trên iPhone với giao diện tiếng Việt.",
-        "shots": ["Tiến độ theo cấp độ", "Bài kiểm tra từ vựng", "Ôn từ trả lời sai", "Tra cứu từ vựng", "Chi tiết từ", "Nhắc học hằng ngày"],
+        "gallery_intro": "Khám phá tính năng ôn từ sai, tiện ích, radio từ vựng và nhiều hơn nữa qua ảnh xem trước trên iPhone. Cuộn ngang để xem tất cả hình ảnh.",
+        "shots": ["Ôn từ trả lời sai", "Tiện ích Màn hình chính", "Radio từ vựng", "Tiến độ theo cấp độ JLPT", "Ví dụ và chi tiết từ", "Nhắc học hằng ngày"],
         "hsk_gallery_title": "Khám phá HSK Pocket Word", "hsk_gallery_intro": "Học theo cấp độ HSK, tìm từ bằng chữ Hán hoặc pinyin, ôn tập với câu ví dụ và phát âm. Ảnh xem trước dùng giao diện tiếng Anh.",
         "hsk_shots": ["Bài kiểm tra từ vựng", "Tiến độ theo cấp HSK", "Tìm bằng chữ Hán hoặc pinyin", "Chi tiết từ", "Nhắc học hằng ngày"],
         "apps_eyebrow": "Ứng dụng Pocket Word", "apps_title": "Chọn ngôn ngữ bạn muốn học",
@@ -305,6 +305,7 @@ for code, details in PAGE_DETAILS.items():
     LOCALES[code].update(details)
 
 IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "cn", "zh-TW": "tw", "vi": "vi"}
+JLPT_SCREENSHOTS = ("review", "widgets", "radio", "levels", "details", "reminders")
 HSK_IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "en", "zh-TW": "en", "vi": "en"}
 
 
@@ -323,7 +324,7 @@ def page(locale, d):
     hsk_policy_anchor = {"en": "en", "ko": "ko", "zh-CN": "en", "zh-TW": "en", "vi": "vi"}[locale]
     hsk_policy_label = d["privacy_hsk"] + (" (English)" if locale in ("zh-CN", "zh-TW") else "")
     canonical = url(locale)
-    image = f"{BASE}/images/{image_locale}/1.webp"
+    image = f"{BASE}/images/iphone/{image_locale}/review.webp"
     alternates = "\n".join(
         f'<link rel="alternate" hreflang="{e(code)}" href="{url(code)}">'
         for code in LOCALES
@@ -340,8 +341,8 @@ def page(locale, d):
         for i, (title, body) in enumerate(d["features"], 1)
     )
     shots = "".join(
-        f'<figure class="shot"><img src="/images/{image_locale}/{i}.webp" width="1183" height="2441" loading="lazy" decoding="async" alt="{e(d["jlpt_name"] + " — " + caption)}"><figcaption>{e(caption)}</figcaption></figure>'
-        for i, caption in enumerate(d["shots"], 1)
+        f'<figure class="shot"><img src="/images/iphone/{image_locale}/{name}.webp" width="900" height="1951" loading="lazy" decoding="async" alt="{e(d["jlpt_name"] + " — " + caption)}"><figcaption>{e(caption)}</figcaption></figure>'
+        for name, caption in zip(JLPT_SCREENSHOTS, d["shots"])
     )
     hsk_shots = "".join(
         f'<figure class="shot"><img src="/images/hsk/{hsk_image_locale}/{i}.webp" width="1183" height="2441" loading="lazy" decoding="async" alt="{e("HSK Pocket Word — " + caption)}"><figcaption>{e(caption)}</figcaption></figure>'
@@ -357,7 +358,7 @@ def page(locale, d):
             {"@type": "Organization", "@id": BASE + "/#organization", "name": "Pocketword", "legalName": "Pocketword", "brand": "Pocket Word", "url": BASE + "/", "logo": BASE + "/jlpt-pocket-word.png", "email": "pocketword.cs@pocketword.site", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "pocketword.cs@pocketword.site"}, "founder": {"@type": "Person", "name": "Jaelyung Kim"}},
             {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical, "name": d["title"], "description": d["description"], "inLanguage": d["lang"], "isPartOf": {"@id": BASE + "/#website"}, "about": [{"@id": BASE + "/#jlpt"}, {"@id": BASE + "/#hsk"}]},
             {"@type": "WebSite", "@id": BASE + "/#website", "name": "Pocket Word", "url": BASE + "/", "publisher": {"@id": BASE + "/#organization"}, "inLanguage": list(LOCALES)},
-            {"@type": "SoftwareApplication", "@id": BASE + "/#jlpt", "name": d["jlpt_name"], "alternateName": "JLPT Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": JLPT, "downloadUrl": [JLPT, JLPT_GOOGLE_PLAY], "image": BASE + "/jlpt-pocket-word.png", "screenshot": [f"{BASE}/images/{image_locale}/{i}.webp" for i in range(1, 7)], "description": d["jlpt_copy"], "publisher": {"@id": BASE + "/#organization"}},
+            {"@type": "SoftwareApplication", "@id": BASE + "/#jlpt", "name": d["jlpt_name"], "alternateName": "JLPT Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": JLPT, "downloadUrl": [JLPT, JLPT_GOOGLE_PLAY], "image": BASE + "/jlpt-pocket-word.png", "screenshot": [f"{BASE}/images/iphone/{image_locale}/{name}.webp" for name in JLPT_SCREENSHOTS], "description": d["jlpt_copy"], "publisher": {"@id": BASE + "/#organization"}},
             {"@type": "SoftwareApplication", "@id": BASE + "/#hsk", "name": "HSK Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": HSK, "downloadUrl": [HSK, HSK_GOOGLE_PLAY], "image": BASE + "/hsk-pocket-word.png", "screenshot": [f"{BASE}/images/hsk/{hsk_image_locale}/{i}.webp" for i in range(1, 6)], "description": d["hsk_copy"], "publisher": {"@id": BASE + "/#organization"}},
         ],
     }
@@ -382,7 +383,7 @@ def page(locale, d):
   <meta property="og:image" content="{image}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/jlpt-pocket-word.png">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=20261209-iphone">
   <script type="application/ld+json">{ld}</script>
 <style>
 .download-section{{padding:72px 0;background:#111;color:#fff}}
@@ -414,7 +415,7 @@ def page(locale, d):
       <div><div class="eyebrow">{e(d['eyebrow'])}</div><h1>{e(d['h1'])}</h1><p class="lead">{e(d['lead'])}</p>
         <div class="hero-points">{chips}</div><div class="hero-actions"><a class="button" href="#download">{e(d['download'])} <span aria-hidden="true">↓</span></a><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a></div>
       </div>
-      <div class="hero-art" aria-hidden="true"><img src="/images/{image_locale}/1.webp" width="1183" height="2441" alt="" fetchpriority="high"><img src="/images/{image_locale}/2.webp" width="1183" height="2441" alt=""></div>
+      <div class="hero-art" aria-hidden="true"><img src="/images/iphone/{image_locale}/review.webp" width="900" height="1951" alt="" fetchpriority="high"><img src="/images/iphone/{image_locale}/widgets.webp" width="900" height="1951" alt="" decoding="async"></div>
     </div></div>
     <section class="download-section" id="download"><div class="wrap"><div class="section-head"><div class="eyebrow">{e(d['download'])}</div><h2>{e(d['download_title'])}</h2><p>{e(d['download_intro'])}</p></div><div class="download-grid"><article class="download-card"><div class="download-card-head"><img src="/jlpt-pocket-word.png" width="60" height="60" alt=""><div><h3>{e(d['download_jlpt'])}</h3><p>{e(d['download_japanese'])}</p></div></div><div class="store-buttons"><a class="store-btn" href="{JLPT}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 2 2.7 3.4 2.6 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.3-2.6 1-1.5 1.4-2.9 1.5-3-.1 0-2.9-1.1-2.9-4.3zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span>{e(d['download_apple'])}</span></a><a class="store-btn" href="{JLPT_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2L13.7 12 3.6 1.8zm11.2 11.3 2.6 2.6-11.6 6.6 9-9.2zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.9 2.8-2.8zM5.8 1.7l11.6 6.6-2.6 2.6-9-9.2z"/></svg><span>{e(d['download_google'])}</span></a></div></article><article class="download-card"><div class="download-card-head"><img src="/hsk-pocket-word.png" width="60" height="60" alt=""><div><h3>{e(d['download_hsk'])}</h3><p>{e(d['download_chinese'])}</p></div></div><div class="store-buttons"><a class="store-btn" href="{HSK}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 2 2.7 3.4 2.6 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.3-2.6 1-1.5 1.4-2.9 1.5-3-.1 0-2.9-1.1-2.9-4.3zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span>{e(d['download_apple'])}</span></a><a class="store-btn" href="{HSK_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2L13.7 12 3.6 1.8zm11.2 11.3 2.6 2.6-11.6 6.6 9-9.2zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.9 2.8-2.8zM5.8 1.7l11.6 6.6-2.6 2.6-9-9.2z"/></svg><span>{e(d['download_google'])}</span></a></div></article></div></div></section>
     <section id="features"><div class="wrap">
@@ -422,8 +423,8 @@ def page(locale, d):
       <div class="feature-grid">{features}</div>
     </div></section>
     <section class="gallery-section" id="preview"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">{e(d['gallery_eyebrow'])}</div><h2>{e(d['gallery_title'])}</h2><p>{e(d['gallery_intro'])}</p></div>
-      <div class="gallery">{shots}</div>
+      <div class="section-head"><div class="eyebrow">{e(d['gallery_eyebrow'])}</div><h2 id="preview-title">{e(d['gallery_title'])}</h2><p>{e(d['gallery_intro'])}</p></div>
+      <div class="gallery gallery-jlpt" role="region" aria-labelledby="preview-title" tabindex="0">{shots}</div>
     </div></section>
     <section class="gallery-section" id="hsk-preview"><div class="wrap">
       <div class="section-head"><div class="eyebrow">HSK Pocket Word</div><h2>{e(d['hsk_gallery_title'])}</h2><p>{e(d['hsk_gallery_intro'])}</p></div>
