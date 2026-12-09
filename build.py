@@ -4,8 +4,9 @@ from pathlib import Path
 import json
 
 ROOT = Path(__file__).parent
-BASE = "https://jaelyung.github.io"
+BASE = "https://pocketword.site"
 JLPT = "https://apps.apple.com/app/id6768330065"
+JLPT_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.jlkim.jlptpocketword"
 HSK = "https://apps.apple.com/app/id6761183360"
 HSK_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.jlkim.hskpocketword"
 LOCALES = {
@@ -13,7 +14,7 @@ LOCALES = {
         "path": "/", "lang": "en", "label": "English",
         "title": "JLPT Pocket Word & HSK Pocket Word | Pocket Word",
         "description": "Explore JLPT Pocket Word for Japanese and HSK Pocket Word for Chinese. Study vocabulary by level with quick quizzes, review, pronunciation, and daily practice.",
-        "eyebrow": "JLPT vocabulary app for iPhone",
+        "eyebrow": "JLPT vocabulary app for iPhone and Android",
         "h1": "JLPT Pocket Word: Japanese vocabulary from N5 to N1",
         "lead": "Study Japanese words from JLPT N5 to N1 in 10-question sets. Missed words return for review, with example sentences, reading guides, and pronunciation. Pocket Word also offers HSK vocabulary practice for Chinese learners.",
         "chips": ["Japanese JLPT N5–N1", "Chinese HSK", "Made for everyday study"],
@@ -37,7 +38,7 @@ LOCALES = {
         "app_cta": "View on the App Store",
         "faq_eyebrow": "Quick answers", "faq_title": "About Pocket Word",
         "faq": [
-            ("What is JLPT Pocket Word?", "JLPT Pocket Word is an iPhone vocabulary app for Japanese learners. It organizes words by JLPT level from N5 to N1 and offers quizzes, review, pronunciation, and examples."),
+            ("What is JLPT Pocket Word?", "JLPT Pocket Word is a vocabulary app for Japanese learners on iPhone and Android. It organizes words by JLPT level from N5 to N1 and offers quizzes, review, pronunciation, and examples."),
             ("How long is a study session?", "Each study set has 10 questions, so you can practice JLPT vocabulary in a short break."),
             ("How can I review words I missed?", "Missed words return automatically for review. You can also review them after a quiz, save favorites, or find words in the vocabulary list."),
             ("Is there an app for Chinese vocabulary?", "Yes. HSK Pocket Word is the companion app for Chinese HSK vocabulary practice."),
@@ -47,8 +48,8 @@ LOCALES = {
     "ko": {
         "path": "/ko/", "lang": "ko", "label": "한국어",
         "title": "JLPT 포켓 단어: 내 손안의 일본어 단어장 | Pocket Word",
-        "description": "JLPT 포켓 단어: 내 손안의 일본어 단어장과 HSK 포켓 단어를 소개합니다. 레벨별 학습, 짧은 퀴즈, 오답 복습, 발음 듣기를 살펴보세요.",
-        "eyebrow": "iPhone용 JLPT 일본어 단어 앱", "h1": "JLPT 포켓 단어: 내 손안의 일본어 단어장",
+        "description": "JLPT N5부터 N1까지 일본어 단어를 10문제 퀴즈와 오답 복습으로 공부하세요. iPhone·Android에서 예문, 후리가나, 발음 듣기를 지원하는 JLPT 포켓 단어와 HSK 포켓 단어를 소개합니다.",
+        "eyebrow": "iPhone·Android용 JLPT 일본어 단어 앱", "h1": "JLPT 포켓 단어: 내 손안의 일본어 단어장",
         "lead": "JLPT N5부터 N1까지 일본어 단어를 10문제씩 공부하세요. 틀린 단어는 다시 출제되며 예문, 한자 읽기, 발음 듣기를 지원합니다. 중국어 학습자를 위한 HSK 포켓 단어도 함께 소개합니다.",
         "chips": ["일본어 JLPT N5–N1", "중국어 HSK", "부담 없는 매일 학습"],
         "primary": "JLPT 앱 살펴보기", "nav_apps": "앱", "nav_features": "학습 방법",
@@ -71,9 +72,13 @@ LOCALES = {
         "app_cta": "App Store에서 보기",
         "faq_eyebrow": "자주 묻는 질문", "faq_title": "Pocket Word가 궁금하다면",
         "faq": [
-            ("JLPT 포켓 단어: 내 손안의 일본어 단어장은 어떤 앱인가요?", "일본어 학습자를 위한 iPhone 단어 앱입니다. JLPT N5부터 N1까지 단어를 레벨별로 학습하며 퀴즈, 복습, 발음, 예문 기능을 사용할 수 있습니다."),
+            ("JLPT 포켓 단어: 내 손안의 일본어 단어장은 어떤 앱인가요?", "iPhone과 Android에서 사용할 수 있는 일본어 단어 앱입니다. JLPT N5부터 N1까지 단어를 레벨별로 학습하며 퀴즈, 복습, 발음, 예문 기능을 사용할 수 있습니다."),
             ("한 번에 몇 문제를 공부하나요?", "한 세트는 10문제로 구성되어 있어 짧은 시간에도 JLPT 단어를 공부할 수 있습니다."),
             ("틀린 단어는 어떻게 복습하나요?", "틀린 단어는 다시 출제되어 반복해서 익힐 수 있습니다. 퀴즈 결과에서 복습하거나 즐겨찾기에 저장하고 단어장에서 찾아볼 수도 있습니다."),
+            ("일본어 단어 공부를 처음 시작할 때 어떻게 사용하면 좋나요?", "히라가나와 가타카나를 익힌 뒤 JLPT N5 레벨을 선택해 10문제씩 풀어보세요. 답을 고른 뒤 단어의 읽기와 뜻, 예문, 발음을 확인하고 틀린 단어를 다시 복습하세요. 문법과 듣기 공부도 함께 진행하면 좋습니다."),
+            ("JLPT 포켓 단어는 어떤 학습자에게 적합한가요?", "JLPT N5부터 N1까지 레벨별 일본어 어휘를 익히려는 분, 출퇴근길에 짧은 퀴즈를 풀고 싶은 분, 틀린 단어와 즐겨찾기 단어를 반복해서 복습하려는 분에게 적합합니다. 회화나 문법 설명이 중심인 강의 앱을 찾는 경우에는 별도의 학습 자료도 함께 활용하세요."),
+            ("외운 일본어 단어를 자꾸 잊어버리면 어떻게 복습하나요?", "틀린 단어가 다시 나오면 읽기와 뜻을 떠올린 뒤 답을 고르세요. 답변 후 예문과 발음을 확인하고, 계속 헷갈리는 단어는 즐겨찾기에 저장해 모아서 학습할 수 있습니다. 한 번에 많은 문제를 풀기보다 짧게 나누어 꾸준히 복습해 보세요."),
+            ("무료로 사용할 수 있나요? 가격은 어디서 확인하나요?", "다운로드 가격과 앱 내 구매 여부는 App Store 또는 Google Play의 최신 상품 정보를 확인하세요. 설치한 앱의 이용권 안내에서 현재 이용 가능한 기능과 구매 옵션을 확인할 수 있습니다. iOS와 Android의 판매 조건은 다를 수 있으며, 가격은 각 스토어의 국가·통화에 따라 표시됩니다."),
             ("중국어 단어 앱도 있나요?", "네. HSK 포켓 단어로 중국어 HSK 어휘를 공부할 수 있습니다."),
         ],
         "contact": "개발자에게 문의", "privacy_jlpt": "JLPT 개인정보 처리방침", "privacy_hsk": "HSK 개인정보 처리방침",
@@ -82,7 +87,7 @@ LOCALES = {
         "path": "/zh-cn/", "lang": "zh-CN", "label": "简体中文",
         "title": "JLPT口袋单词：掌上日语单词本 | Pocket Word",
         "description": "了解 JLPT口袋单词：掌上日语单词本和 HSK Pocket Word。按级别学习日语与汉语词汇，练习测验、错题复习和发音。",
-        "eyebrow": "iPhone 日语 JLPT 词汇应用", "h1": "JLPT口袋单词：掌上日语单词本",
+        "eyebrow": "iPhone 和 Android 日语 JLPT 词汇应用", "h1": "JLPT口袋单词：掌上日语单词本",
         "lead": "按 JLPT N5 至 N1 级别学习日语词汇，每组完成 10 道题。答错的单词会再次出现，还可查看例句、假名读音并听发音。页面也介绍 HSK Pocket Word。",
         "chips": ["日语 JLPT N5–N1", "汉语 HSK", "适合日常练习"],
         "primary": "了解 JLPT 应用", "nav_apps": "应用", "nav_features": "学习方式",
@@ -105,7 +110,7 @@ LOCALES = {
         "app_cta": "在 App Store 查看",
         "faq_eyebrow": "常见问题", "faq_title": "了解 Pocket Word",
         "faq": [
-            ("JLPT口袋单词：掌上日语单词本是什么？", "这是一款面向日语学习者的 iPhone 词汇应用，按 JLPT N5 至 N1 分级，提供测验、复习、发音和例句。"),
+            ("JLPT口袋单词：掌上日语单词本是什么？", "这是一款面向日语学习者的 iPhone 和 Android 词汇应用，按 JLPT N5 至 N1 分级，提供测验、复习、发音和例句。"),
             ("每组测验有多少题？", "每组包含 10 道题，方便利用短暂休息时间练习 JLPT 词汇。"),
             ("怎样复习答错的单词？", "答错的单词会再次出现，供你反复练习。也可以在测验结果中复习、收藏单词，或在词汇列表中查找。"),
             ("有学习汉语词汇的应用吗？", "有。HSK Pocket Word 可用于练习 HSK 汉语词汇。"),
@@ -116,7 +121,7 @@ LOCALES = {
         "path": "/zh-tw/", "lang": "zh-TW", "label": "繁體中文",
         "title": "JLPT 口袋單字：日文學習與日檢 | Pocket Word",
         "description": "認識 JLPT 口袋單字：日文學習與日檢，以及 HSK Pocket Word。按級別學習日文與中文單字，使用測驗、錯題複習和發音功能。",
-        "eyebrow": "iPhone 日文 JLPT 單字應用程式", "h1": "JLPT 口袋單字：日文學習與日檢",
+        "eyebrow": "iPhone 與 Android 日文 JLPT 單字應用程式", "h1": "JLPT 口袋單字：日文學習與日檢",
         "lead": "按 JLPT N5 至 N1 級別學習日文單字，每組練習 10 題。答錯的單字會再次出現，還可查看例句、假名讀音並聆聽發音。頁面也介紹 HSK Pocket Word。",
         "chips": ["日文 JLPT N5–N1", "中文 HSK", "適合日常練習"],
         "primary": "了解 JLPT 應用程式", "nav_apps": "應用程式", "nav_features": "學習方式",
@@ -139,7 +144,7 @@ LOCALES = {
         "app_cta": "在 App Store 查看",
         "faq_eyebrow": "常見問題", "faq_title": "認識 Pocket Word",
         "faq": [
-            ("JLPT 口袋單字：日文學習與日檢是什麼？", "這是一款供日文學習者使用的 iPhone 單字應用程式，按 JLPT N5 至 N1 分級，提供測驗、複習、發音與例句。"),
+            ("JLPT 口袋單字：日文學習與日檢是什麼？", "這是一款供日文學習者使用的 iPhone 與 Android 單字應用程式，按 JLPT N5 至 N1 分級，提供測驗、複習、發音與例句。"),
             ("每組測驗有幾題？", "每組包含 10 題，方便利用短暫休息時間練習 JLPT 單字。"),
             ("如何複習答錯的單字？", "答錯的單字會再次出現，供你反覆練習。也可以在測驗結果中複習、收藏單字，或在單字列表中搜尋。"),
             ("有學習中文單字的應用程式嗎？", "有。HSK Pocket Word 可用來練習 HSK 中文單字。"),
@@ -150,7 +155,7 @@ LOCALES = {
         "path": "/vi/", "lang": "vi", "label": "Tiếng Việt",
         "title": "JLPT Pocket Word: Tiếng Nhật | Pocket Word",
         "description": "Khám phá JLPT Pocket Word: Tiếng Nhật và HSK Pocket Word. Học từ vựng tiếng Nhật, tiếng Trung theo cấp độ với bài kiểm tra ngắn, ôn tập và phát âm.",
-        "eyebrow": "Ứng dụng từ vựng JLPT cho iPhone", "h1": "JLPT Pocket Word: Tiếng Nhật từ N5 đến N1",
+        "eyebrow": "Ứng dụng từ vựng JLPT cho iPhone và Android", "h1": "JLPT Pocket Word: Tiếng Nhật từ N5 đến N1",
         "lead": "Học từ vựng tiếng Nhật từ JLPT N5 đến N1 theo từng bộ 10 câu hỏi. Từ trả lời sai sẽ xuất hiện lại để ôn tập; ứng dụng có câu ví dụ, cách đọc và phát âm. Trang này cũng giới thiệu HSK Pocket Word.",
         "chips": ["Tiếng Nhật JLPT N5–N1", "Tiếng Trung HSK", "Luyện tập mỗi ngày"],
         "primary": "Khám phá ứng dụng JLPT", "nav_apps": "Ứng dụng", "nav_features": "Cách học",
@@ -173,7 +178,7 @@ LOCALES = {
         "app_cta": "Xem trên App Store",
         "faq_eyebrow": "Giải đáp nhanh", "faq_title": "Về Pocket Word",
         "faq": [
-            ("JLPT Pocket Word: Tiếng Nhật là gì?", "Đây là ứng dụng từ vựng trên iPhone dành cho người học tiếng Nhật. Từ được chia theo cấp độ JLPT N5 đến N1, kèm bài kiểm tra, ôn tập, phát âm và câu ví dụ."),
+            ("JLPT Pocket Word: Tiếng Nhật là gì?", "Đây là ứng dụng từ vựng trên iPhone và Android dành cho người học tiếng Nhật. Từ được chia theo cấp độ JLPT N5 đến N1, kèm bài kiểm tra, ôn tập, phát âm và câu ví dụ."),
             ("Mỗi lần học có bao nhiêu câu hỏi?", "Mỗi bộ học gồm 10 câu hỏi, phù hợp để luyện từ vựng JLPT trong một khoảng nghỉ ngắn."),
             ("Làm sao để ôn những từ trả lời sai?", "Từ trả lời sai sẽ xuất hiện lại để bạn luyện tập. Bạn cũng có thể ôn ở màn hình kết quả, lưu từ yêu thích hoặc tìm trong danh sách từ vựng."),
             ("Có ứng dụng học từ vựng tiếng Trung không?", "Có. HSK Pocket Word giúp bạn luyện từ vựng tiếng Trung theo HSK."),
@@ -181,6 +186,123 @@ LOCALES = {
         "contact": "Liên hệ nhà phát triển", "privacy_jlpt": "Chính sách quyền riêng tư JLPT", "privacy_hsk": "Chính sách quyền riêng tư HSK",
     },
 }
+
+# Localized content already present on the public site.
+PAGE_DETAILS = {'en': {'download': 'Download',
+        'download_title': 'Download Pocket Word',
+        'download_intro': 'Get the app for your device and start studying today.',
+        'download_jlpt': 'JLPT Pocket Word',
+        'download_hsk': 'HSK Pocket Word',
+        'download_japanese': 'Japanese · JLPT N5–N1',
+        'download_chinese': 'Chinese · HSK',
+        'download_apple': 'Download on the App Store',
+        'download_google': 'Get it on Google Play',
+        'nav_company': 'Company',
+        'company_eyebrow': 'Company',
+        'company_title': 'About Pocketword',
+        'company_intro': 'Pocketword builds focused vocabulary apps that help learners prepare for language '
+                         'proficiency exams, starting with JLPT Pocket Word for Japanese and HSK Pocket Word '
+                         'for Chinese.',
+        'company_name_label': 'Company',
+        'company_ceo_label': 'CEO',
+        'company_contact_label': 'Contact',
+        'company_faq': '<details><summary>Who makes Pocket Word?</summary><p>Pocket Word apps are built and '
+                       'operated by Pocketword, a language-learning app company. For support or business '
+                       'inquiries, email <a '
+                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>.</p></details>',
+        'footer_ceo': 'CEO',
+        'contact': 'Contact us'},
+ 'ko': {'download': '다운로드',
+        'download_title': 'Pocket Word 다운로드',
+        'download_intro': '기기에 맞는 앱을 내려받고 오늘부터 공부를 시작하세요.',
+        'download_jlpt': 'JLPT 포켓 단어',
+        'download_hsk': 'HSK 포켓 단어',
+        'download_japanese': '일본어 · JLPT N5–N1',
+        'download_chinese': '중국어 · HSK',
+        'download_apple': 'App Store에서 다운로드',
+        'download_google': 'Google Play에서 받기',
+        'nav_company': '회사 소개',
+        'company_eyebrow': '회사 소개',
+        'company_title': 'Pocketword 소개',
+        'company_intro': 'Pocketword는 어학 시험을 준비하는 학습자를 위한 단어 앱을 만듭니다. 일본어 JLPT 포켓 단어와 중국어 HSK 포켓 단어를 서비스하고 '
+                         '있습니다.',
+        'company_name_label': '상호',
+        'company_ceo_label': '대표',
+        'company_contact_label': '문의',
+        'company_faq': '<details><summary>Pocket Word는 누가 만드나요?</summary><p>Pocket Word 앱은 언어 학습 앱 회사 '
+                       'Pocketword가 개발·운영합니다. 고객 지원 및 비즈니스 문의는 <a '
+                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>로 '
+                       '보내주세요.</p></details>',
+        'footer_ceo': '대표',
+        'contact': '문의하기'},
+ 'zh-CN': {'download': '下载',
+           'download_title': '下载 Pocket Word',
+           'download_intro': '选择适合你设备的应用，今天就开始学习。',
+           'download_jlpt': 'JLPT口袋单词',
+           'download_hsk': 'HSK Pocket Word',
+           'download_japanese': '日语 · JLPT N5–N1',
+           'download_chinese': '汉语 · HSK',
+           'download_apple': '在 App Store 下载',
+           'download_google': '在 Google Play 获取',
+           'nav_company': '公司',
+           'company_eyebrow': '公司介绍',
+           'company_title': '关于 Pocketword',
+           'company_intro': 'Pocketword 致力于开发帮助学习者备考语言能力考试的词汇应用，目前提供日语 JLPT口袋单词和汉语 HSK Pocket Word。',
+           'company_name_label': '公司名称',
+           'company_ceo_label': '负责人',
+           'company_contact_label': '联系方式',
+           'company_faq': '<details><summary>Pocket Word 由谁开发？</summary><p>Pocket Word 系列应用由语言学习应用公司 '
+                          'Pocketword 开发和运营。如需支持或商务合作，请发送邮件至 <a '
+                          'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>。</p></details>',
+           'footer_ceo': '负责人',
+           'contact': '联系我们'},
+ 'zh-TW': {'download': '下載',
+           'download_title': '下載 Pocket Word',
+           'download_intro': '選擇適合你裝置的應用程式，今天就開始學習。',
+           'download_jlpt': 'JLPT 口袋單字',
+           'download_hsk': 'HSK Pocket Word',
+           'download_japanese': '日文 · JLPT N5–N1',
+           'download_chinese': '中文 · HSK',
+           'download_apple': '在 App Store 下載',
+           'download_google': '在 Google Play 取得',
+           'nav_company': '公司',
+           'company_eyebrow': '公司介紹',
+           'company_title': '關於 Pocketword',
+           'company_intro': 'Pocketword 致力於開發協助學習者準備語言能力檢定的單字應用程式，目前提供日文 JLPT 口袋單字與中文 HSK Pocket Word。',
+           'company_name_label': '公司名稱',
+           'company_ceo_label': '負責人',
+           'company_contact_label': '聯絡方式',
+           'company_faq': '<details><summary>Pocket Word 由誰開發？</summary><p>Pocket Word 系列應用程式由語言學習應用程式公司 '
+                          'Pocketword 開發與營運。如需支援或商務合作，請寄信至 <a '
+                          'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>。</p></details>',
+           'footer_ceo': '負責人',
+           'contact': '聯絡我們'},
+ 'vi': {'download': 'Tải xuống',
+        'download_title': 'Tải Pocket Word',
+        'download_intro': 'Tải ứng dụng cho thiết bị của bạn và bắt đầu học ngay hôm nay.',
+        'download_jlpt': 'JLPT Pocket Word',
+        'download_hsk': 'HSK Pocket Word',
+        'download_japanese': 'Tiếng Nhật · JLPT N5–N1',
+        'download_chinese': 'Tiếng Trung · HSK',
+        'download_apple': 'Tải trên App Store',
+        'download_google': 'Tải trên Google Play',
+        'nav_company': 'Công ty',
+        'company_eyebrow': 'Công ty',
+        'company_title': 'Về Pocketword',
+        'company_intro': 'Pocketword phát triển các ứng dụng từ vựng giúp người học chuẩn bị cho các kỳ thi '
+                         'năng lực ngôn ngữ, gồm JLPT Pocket Word cho tiếng Nhật và HSK Pocket Word cho '
+                         'tiếng Trung.',
+        'company_name_label': 'Tên công ty',
+        'company_ceo_label': 'Người đại diện',
+        'company_contact_label': 'Liên hệ',
+        'company_faq': '<details><summary>Ai phát triển Pocket Word?</summary><p>Các ứng dụng Pocket Word '
+                       'được phát triển và vận hành bởi Pocketword, công ty chuyên về ứng dụng học ngôn ngữ. '
+                       'Để được hỗ trợ hoặc liên hệ hợp tác, vui lòng gửi email đến <a '
+                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>.</p></details>',
+        'footer_ceo': 'Người đại diện',
+        'contact': 'Liên hệ'}}
+for code, details in PAGE_DETAILS.items():
+    LOCALES[code].update(details)
 
 IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "cn", "zh-TW": "tw", "vi": "vi"}
 HSK_IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "en", "zh-TW": "en", "vi": "en"}
@@ -198,8 +320,8 @@ def page(locale, d):
     image_locale = IMAGE_LOCALES[locale]
     hsk_image_locale = HSK_IMAGE_LOCALES[locale]
     jlpt_policy_anchor = {"en": "en", "ko": "ko", "zh-CN": "zh-cn", "zh-TW": "zh-tw", "vi": "vi"}[locale]
-    hsk_policy_anchor = {"en": "en", "ko": "ko", "zh-CN": "en", "zh-TW": "en", "vi": "en"}[locale]
-    hsk_policy_label = d["privacy_hsk"] + (" (English)" if locale in ("zh-CN", "zh-TW", "vi") else "")
+    hsk_policy_anchor = {"en": "en", "ko": "ko", "zh-CN": "en", "zh-TW": "en", "vi": "vi"}[locale]
+    hsk_policy_label = d["privacy_hsk"] + (" (English)" if locale in ("zh-CN", "zh-TW") else "")
     canonical = url(locale)
     image = f"{BASE}/images/{image_locale}/1.webp"
     alternates = "\n".join(
@@ -228,14 +350,14 @@ def page(locale, d):
     faq = "".join(
         f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>'
         for q, a in d["faq"]
-    )
+    ) + d["company_faq"]
     graph = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "Organization", "@id": BASE + "/#organization", "name": "Pocket Word", "url": BASE + "/", "email": "jaekim7724@gmail.com", "founder": {"@type": "Person", "name": "Jaelyung Kim"}},
+            {"@type": "Organization", "@id": BASE + "/#organization", "name": "Pocketword", "legalName": "Pocketword", "brand": "Pocket Word", "url": BASE + "/", "logo": BASE + "/jlpt-pocket-word.png", "email": "pocketword.cs@pocketword.site", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "pocketword.cs@pocketword.site"}, "founder": {"@type": "Person", "name": "Jaelyung Kim"}},
             {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical, "name": d["title"], "description": d["description"], "inLanguage": d["lang"], "isPartOf": {"@id": BASE + "/#website"}, "about": [{"@id": BASE + "/#jlpt"}, {"@id": BASE + "/#hsk"}]},
             {"@type": "WebSite", "@id": BASE + "/#website", "name": "Pocket Word", "url": BASE + "/", "publisher": {"@id": BASE + "/#organization"}, "inLanguage": list(LOCALES)},
-            {"@type": "SoftwareApplication", "@id": BASE + "/#jlpt", "name": d["jlpt_name"], "alternateName": "JLPT Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS", "url": JLPT, "downloadUrl": JLPT, "image": BASE + "/jlpt-pocket-word.png", "screenshot": [f"{BASE}/images/{image_locale}/{i}.webp" for i in range(1, 7)], "description": d["jlpt_copy"], "publisher": {"@id": BASE + "/#organization"}},
+            {"@type": "SoftwareApplication", "@id": BASE + "/#jlpt", "name": d["jlpt_name"], "alternateName": "JLPT Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": JLPT, "downloadUrl": [JLPT, JLPT_GOOGLE_PLAY], "image": BASE + "/jlpt-pocket-word.png", "screenshot": [f"{BASE}/images/{image_locale}/{i}.webp" for i in range(1, 7)], "description": d["jlpt_copy"], "publisher": {"@id": BASE + "/#organization"}},
             {"@type": "SoftwareApplication", "@id": BASE + "/#hsk", "name": "HSK Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": HSK, "downloadUrl": [HSK, HSK_GOOGLE_PLAY], "image": BASE + "/hsk-pocket-word.png", "screenshot": [f"{BASE}/images/hsk/{hsk_image_locale}/{i}.webp" for i in range(1, 6)], "description": d["hsk_copy"], "publisher": {"@id": BASE + "/#organization"}},
         ],
     }
@@ -262,21 +384,39 @@ def page(locale, d):
   <link rel="icon" href="/jlpt-pocket-word.png">
   <link rel="stylesheet" href="/style.css">
   <script type="application/ld+json">{ld}</script>
+<style>
+.download-section{{padding:72px 0;background:#111;color:#fff}}
+.download-section .section-head p,.download-section .eyebrow{{color:#bdbdbd}}
+.download-section h2{{color:#fff}}
+.download-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}}
+.download-card{{background:#1c1c1c;border:1px solid #2c2c2c;border-radius:20px;padding:24px}}
+.download-card-head{{display:flex;align-items:center;gap:14px;margin-bottom:18px}}
+.download-card-head img{{width:60px;height:60px;border-radius:14px}}
+.download-card-head h3{{margin:0;font-size:20px;color:#fff}}
+.download-card-head p{{margin:2px 0 0;color:#a3a3a3;font-size:14px}}
+.store-buttons{{display:flex;flex-direction:column;gap:10px}}
+.store-btn{{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 20px;border-radius:14px;background:#fff;color:#111;font-size:17px;font-weight:700;text-decoration:none}}
+.store-btn:hover,.store-btn:focus-visible{{background:#e8e8e8}}
+.store-btn svg{{width:22px;height:22px;flex:none}}
+.store-btn.disabled{{background:transparent;color:#8a8a8a;border:1px dashed #444;cursor:default}}
+@media (max-width:520px){{.download-section{{padding:48px 0}}}}
+</style>
 </head>
 <body>
   <header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span>Pocket Word</a>
-    <div class="header-actions"><a href="#features">{e(d['nav_features'])}</a><a href="#apps">{e(d['nav_apps'])}</a>
+    <div class="header-actions"><a href="#download">{e(d['download'])}</a><a href="#features">{e(d['nav_features'])}</a><a href="#apps">{e(d['nav_apps'])}</a><a href="#company">{e(d['nav_company'])}</a>
       <nav class="language-nav" aria-label="Language">{language_links}</nav>
     </div>
   </div></header>
   <main>
     <div class="hero"><div class="wrap hero-grid">
       <div><div class="eyebrow">{e(d['eyebrow'])}</div><h1>{e(d['h1'])}</h1><p class="lead">{e(d['lead'])}</p>
-        <div class="hero-points">{chips}</div><div class="hero-actions"><a class="button" href="#features">{e(d['primary'])} <span aria-hidden="true">→</span></a><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-points">{chips}</div><div class="hero-actions"><a class="button" href="#download">{e(d['download'])} <span aria-hidden="true">↓</span></a><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="hero-art" aria-hidden="true"><img src="/images/{image_locale}/1.webp" width="1183" height="2441" alt="" fetchpriority="high"><img src="/images/{image_locale}/2.webp" width="1183" height="2441" alt=""></div>
     </div></div>
+    <section class="download-section" id="download"><div class="wrap"><div class="section-head"><div class="eyebrow">{e(d['download'])}</div><h2>{e(d['download_title'])}</h2><p>{e(d['download_intro'])}</p></div><div class="download-grid"><article class="download-card"><div class="download-card-head"><img src="/jlpt-pocket-word.png" width="60" height="60" alt=""><div><h3>{e(d['download_jlpt'])}</h3><p>{e(d['download_japanese'])}</p></div></div><div class="store-buttons"><a class="store-btn" href="{JLPT}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 2 2.7 3.4 2.6 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.3-2.6 1-1.5 1.4-2.9 1.5-3-.1 0-2.9-1.1-2.9-4.3zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span>{e(d['download_apple'])}</span></a><a class="store-btn" href="{JLPT_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2L13.7 12 3.6 1.8zm11.2 11.3 2.6 2.6-11.6 6.6 9-9.2zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.9 2.8-2.8zM5.8 1.7l11.6 6.6-2.6 2.6-9-9.2z"/></svg><span>{e(d['download_google'])}</span></a></div></article><article class="download-card"><div class="download-card-head"><img src="/hsk-pocket-word.png" width="60" height="60" alt=""><div><h3>{e(d['download_hsk'])}</h3><p>{e(d['download_chinese'])}</p></div></div><div class="store-buttons"><a class="store-btn" href="{HSK}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 2 2.7 3.4 2.6 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.3-2.6 1-1.5 1.4-2.9 1.5-3-.1 0-2.9-1.1-2.9-4.3zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span>{e(d['download_apple'])}</span></a><a class="store-btn" href="{HSK_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2L13.7 12 3.6 1.8zm11.2 11.3 2.6 2.6-11.6 6.6 9-9.2zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.9 2.8-2.8zM5.8 1.7l11.6 6.6-2.6 2.6-9-9.2z"/></svg><span>{e(d['download_google'])}</span></a></div></article></div></div></section>
     <section id="features"><div class="wrap">
       <div class="section-head"><div class="eyebrow">{e(d['features_eyebrow'])}</div><h2>{e(d['features_title'])}</h2><p>{e(d['features_intro'])}</p></div>
       <div class="feature-grid">{features}</div>
@@ -292,7 +432,7 @@ def page(locale, d):
     <section id="apps"><div class="wrap">
       <div class="section-head"><div class="eyebrow">{e(d['apps_eyebrow'])}</div><h2>{e(d['apps_title'])}</h2><p>{e(d['apps_intro'])}</p></div>
       <div class="app-grid">
-        <article class="app-card"><div class="app-card-head"><img src="/jlpt-pocket-word.png" width="66" height="66" loading="lazy" alt=""><h3>{e(d['jlpt_name'])}</h3></div><p>{e(d['jlpt_copy'])}</p><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a></article>
+        <article class="app-card"><div class="app-card-head"><img src="/jlpt-pocket-word.png" width="66" height="66" loading="lazy" alt=""><h3>{e(d['jlpt_name'])}</h3></div><p>{e(d['jlpt_copy'])}</p><a class="button secondary" href="{JLPT}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a><a class="button secondary" href="{JLPT_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></article>
         <article class="app-card"><div class="app-card-head"><img src="/hsk-pocket-word.png" width="66" height="66" loading="lazy" alt=""><h3>{e(d['hsk_name'])}</h3></div><p>{e(d['hsk_copy'])}</p><a class="button secondary" href="{HSK}" target="_blank" rel="noopener noreferrer">{e(d['app_cta'])} <span aria-hidden="true">↗</span></a><a class="button secondary" href="{HSK_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></article>
       </div>
     </div></section>
@@ -300,8 +440,16 @@ def page(locale, d):
       <div class="section-head"><div class="eyebrow">{e(d['faq_eyebrow'])}</div><h2>{e(d['faq_title'])}</h2></div>
       <div class="faq-list">{faq}</div>
     </div></section>
+    <section id="company"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">{e(d['company_eyebrow'])}</div><h2>{e(d['company_title'])}</h2><p>{e(d['company_intro'])}</p></div>
+      <div class="feature-grid">
+        <article class="feature"><h3>{e(d['company_name_label'])}</h3><p>Pocketword</p></article>
+        <article class="feature"><h3>{e(d['company_ceo_label'])}</h3><p>Jaelyung Kim</p></article>
+        <article class="feature"><h3>{e(d['company_contact_label'])}</h3><p><a href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a></p></article>
+      </div>
+    </div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div><p><strong>Pocket Word</strong> · Jaelyung Kim</p><p class="small">© 2026 Jaelyung Kim</p></div><div class="footer-links"><a href="mailto:jaekim7724@gmail.com">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div><p><strong>Pocketword</strong> · {e(d['footer_ceo'])} Jaelyung Kim</p><p class="small"><a href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a></p><p class="small">© 2026 Pocketword. All rights reserved.</p></div><div class="footer-links"><a href="mailto:pocketword.cs@pocketword.site">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
 </body>
 </html>
 """
