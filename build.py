@@ -391,7 +391,7 @@ def page(locale, d):
   <meta property="og:image" content="{image}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/jlpt-pocket-word.png">
-  <link rel="stylesheet" href="/style.css?v=20261209-carousel">
+  <link rel="stylesheet" href="/style.css?v=20261209-gallery">
   <script type="application/ld+json">{ld}</script>
 <style>
 .download-section{{padding:72px 0;background:#111;color:#fff}}
@@ -432,12 +432,12 @@ def page(locale, d):
     </div></section>
     <section class="gallery-section" id="preview" data-carousel><div class="wrap">
       <div class="section-head"><div class="eyebrow">{e(d['gallery_eyebrow'])}</div><h2 id="preview-title">{e(d['gallery_title'])}</h2><p>{e(d['gallery_intro'])}</p></div>
-      <div class="carousel-controls" hidden>
-        <button class="carousel-arrow" type="button" data-previous aria-label="{e(previous_label)}" aria-controls="preview-track"><span aria-hidden="true">←</span></button>
-        <div class="carousel-pagination"><div class="carousel-dots"></div><span class="carousel-count" aria-live="polite" aria-atomic="true"></span></div>
-        <button class="carousel-arrow" type="button" data-next aria-label="{e(next_label)}" aria-controls="preview-track"><span aria-hidden="true">→</span></button>
-      </div>
       <div id="preview-track" class="gallery gallery-jlpt" role="region" aria-labelledby="preview-title" tabindex="0">{shots}</div>
+      <div class="carousel-controls" hidden>
+        <button class="carousel-arrow" type="button" data-previous aria-label="{e(previous_label)}" aria-controls="preview-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+        <button class="carousel-arrow" type="button" data-next aria-label="{e(next_label)}" aria-controls="preview-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+      </div>
+      <span class="carousel-status sr-only" aria-live="polite" aria-atomic="true"></span>
     </div></section>
     <section class="gallery-section" id="hsk-preview"><div class="wrap">
       <div class="section-head"><div class="eyebrow">HSK Pocket Word</div><h2>{e(d['hsk_gallery_title'])}</h2><p>{e(d['hsk_gallery_intro'])}</p></div>
@@ -449,7 +449,7 @@ def page(locale, d):
     </div></section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><div><p>© jaelyungkim 2026</p><p class="small"><a href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a></p></div><div class="footer-links"><a href="mailto:jaekim7724@gmail.com">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
-  <script src="/carousel.js?v=20261209" defer></script>
+  <script src="/carousel.js?v=20261209-gallery" defer></script>
 </body>
 </html>
 """

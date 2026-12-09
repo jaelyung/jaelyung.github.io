@@ -16,20 +16,15 @@
 @media(max-width:850px){.hero-art{width:min(100%,520px);margin:auto}.gallery-jlpt .shot{flex-basis:40%}}
 @media(max-width:580px){.hero-art{gap:12px}.hero-art img{width:calc((100% - 12px)/2);border-radius:12px}.gallery-jlpt{gap:16px}.gallery-jlpt .shot{flex-basis:76%}.gallery-jlpt .shot img{border-radius:14px}}
 
-/* Carousel controls and complete image cards at each screen size. */
+/* Image-led gallery with a glimpse of the next card and quiet navigation. */
 .gallery-jlpt{scrollbar-width:none;padding-bottom:18px}
 .gallery-jlpt::-webkit-scrollbar{display:none}
-.gallery-jlpt .shot{flex-basis:calc((100% - 40px)/3)}
-.carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:440px;margin:0 auto 22px}
+.gallery-jlpt .shot{flex-basis:clamp(248px,35vw,300px)}
+.carousel-controls{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:12px}
 .carousel-controls[hidden]{display:none}
-.carousel-arrow{display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid #c7dbf6;border-radius:50%;background:#fff;color:#125dca;font:inherit;font-size:24px;cursor:pointer}
-.carousel-arrow:hover:enabled{background:#eaf3ff}
-.carousel-arrow:disabled{opacity:.35;cursor:default}
-.carousel-pagination{display:grid;justify-items:center;gap:6px;min-width:0}
-.carousel-dots{display:flex;justify-content:center;flex-wrap:wrap}
-.carousel-dot{display:grid;place-items:center;width:28px;height:28px;border:0;padding:0;background:transparent;cursor:pointer;border-radius:50%}
-.carousel-dot::after{content:"";width:7px;height:7px;border-radius:50%;background:#c7d5e9}
-.carousel-dot[aria-current=true]::after{background:#146bef;transform:scale(1.3)}
-.carousel-count{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
-@media(max-width:850px){.gallery-jlpt .shot{flex-basis:calc((100% - 20px)/2)}}
-@media(max-width:580px){.gallery-jlpt .shot{flex-basis:100%}}
+.carousel-arrow{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#edf0f5;color:#344158;cursor:pointer;transition:background .18s ease,color .18s ease}
+.carousel-arrow svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.carousel-arrow:hover:enabled{background:#dfe5ee;color:#13213b}
+.carousel-arrow:disabled{color:#b8c1cf;background:#f5f7fa;cursor:default}
+@media(max-width:580px){.gallery-jlpt .shot{flex-basis:min(82%,300px)}}
+@media(prefers-reduced-motion:reduce){.carousel-arrow{transition:none}}
