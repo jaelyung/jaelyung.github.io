@@ -209,7 +209,7 @@ PAGE_DETAILS = {'en': {'download': 'Download',
         'company_faq': '<details><summary>Who makes Pocket Word?</summary><p>Pocket Word apps are built and '
                        'operated by Pocketword, a language-learning app company. For support or business '
                        'inquiries, email <a '
-                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>.</p></details>',
+                       'href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a>.</p></details>',
         'footer_ceo': 'CEO',
         'contact': 'Contact us'},
  'ko': {'download': '다운로드',
@@ -231,7 +231,7 @@ PAGE_DETAILS = {'en': {'download': 'Download',
         'company_contact_label': '문의',
         'company_faq': '<details><summary>Pocket Word는 누가 만드나요?</summary><p>Pocket Word 앱은 언어 학습 앱 회사 '
                        'Pocketword가 개발·운영합니다. 고객 지원 및 비즈니스 문의는 <a '
-                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>로 '
+                       'href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a>로 '
                        '보내주세요.</p></details>',
         'footer_ceo': '대표',
         'contact': '문의하기'},
@@ -253,7 +253,7 @@ PAGE_DETAILS = {'en': {'download': 'Download',
            'company_contact_label': '联系方式',
            'company_faq': '<details><summary>Pocket Word 由谁开发？</summary><p>Pocket Word 系列应用由语言学习应用公司 '
                           'Pocketword 开发和运营。如需支持或商务合作，请发送邮件至 <a '
-                          'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>。</p></details>',
+                          'href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a>。</p></details>',
            'footer_ceo': '负责人',
            'contact': '联系我们'},
  'zh-TW': {'download': '下載',
@@ -274,7 +274,7 @@ PAGE_DETAILS = {'en': {'download': 'Download',
            'company_contact_label': '聯絡方式',
            'company_faq': '<details><summary>Pocket Word 由誰開發？</summary><p>Pocket Word 系列應用程式由語言學習應用程式公司 '
                           'Pocketword 開發與營運。如需支援或商務合作，請寄信至 <a '
-                          'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>。</p></details>',
+                          'href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a>。</p></details>',
            'footer_ceo': '負責人',
            'contact': '聯絡我們'},
  'vi': {'download': 'Tải xuống',
@@ -298,7 +298,7 @@ PAGE_DETAILS = {'en': {'download': 'Download',
         'company_faq': '<details><summary>Ai phát triển Pocket Word?</summary><p>Các ứng dụng Pocket Word '
                        'được phát triển và vận hành bởi Pocketword, công ty chuyên về ứng dụng học ngôn ngữ. '
                        'Để được hỗ trợ hoặc liên hệ hợp tác, vui lòng gửi email đến <a '
-                       'href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a>.</p></details>',
+                       'href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a>.</p></details>',
         'footer_ceo': 'Người đại diện',
         'contact': 'Liên hệ'}}
 for code, details in PAGE_DETAILS.items():
@@ -306,6 +306,13 @@ for code, details in PAGE_DETAILS.items():
 
 IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "cn", "zh-TW": "tw", "vi": "vi"}
 JLPT_SCREENSHOTS = ("review", "widgets", "radio", "levels", "details", "reminders")
+CAROUSEL_LABELS = {
+    "en": ("Previous images", "Next images"),
+    "ko": ("이전 이미지", "다음 이미지"),
+    "zh-CN": ("上一张图片", "下一张图片"),
+    "zh-TW": ("上一張圖片", "下一張圖片"),
+    "vi": ("Ảnh trước", "Ảnh tiếp theo"),
+}
 HSK_IMAGE_LOCALES = {"en": "en", "ko": "kr", "zh-CN": "en", "zh-TW": "en", "vi": "en"}
 
 
@@ -318,6 +325,7 @@ def url(locale):
 
 
 def page(locale, d):
+    previous_label, next_label = CAROUSEL_LABELS[locale]
     image_locale = IMAGE_LOCALES[locale]
     hsk_image_locale = HSK_IMAGE_LOCALES[locale]
     jlpt_policy_anchor = {"en": "en", "ko": "ko", "zh-CN": "zh-cn", "zh-TW": "zh-tw", "vi": "vi"}[locale]
@@ -355,7 +363,7 @@ def page(locale, d):
     graph = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "Organization", "@id": BASE + "/#organization", "name": "Pocketword", "legalName": "Pocketword", "brand": "Pocket Word", "url": BASE + "/", "logo": BASE + "/jlpt-pocket-word.png", "email": "pocketword.cs@pocketword.site", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "pocketword.cs@pocketword.site"}, "founder": {"@type": "Person", "name": "Jaelyung Kim"}},
+            {"@type": "Organization", "@id": BASE + "/#organization", "name": "Pocketword", "legalName": "Pocketword", "brand": "Pocket Word", "url": BASE + "/", "logo": BASE + "/jlpt-pocket-word.png", "email": "jaekim7724@gmail.com", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "jaekim7724@gmail.com"}, "founder": {"@type": "Person", "name": "Jaelyung Kim"}},
             {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical, "name": d["title"], "description": d["description"], "inLanguage": d["lang"], "isPartOf": {"@id": BASE + "/#website"}, "about": [{"@id": BASE + "/#jlpt"}, {"@id": BASE + "/#hsk"}]},
             {"@type": "WebSite", "@id": BASE + "/#website", "name": "Pocket Word", "url": BASE + "/", "publisher": {"@id": BASE + "/#organization"}, "inLanguage": list(LOCALES)},
             {"@type": "SoftwareApplication", "@id": BASE + "/#jlpt", "name": d["jlpt_name"], "alternateName": "JLPT Pocket Word", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android", "url": JLPT, "downloadUrl": [JLPT, JLPT_GOOGLE_PLAY], "image": BASE + "/jlpt-pocket-word.png", "screenshot": [f"{BASE}/images/iphone/{image_locale}/{name}.webp" for name in JLPT_SCREENSHOTS], "description": d["jlpt_copy"], "publisher": {"@id": BASE + "/#organization"}},
@@ -383,7 +391,7 @@ def page(locale, d):
   <meta property="og:image" content="{image}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/jlpt-pocket-word.png">
-  <link rel="stylesheet" href="/style.css?v=20261209-iphone">
+  <link rel="stylesheet" href="/style.css?v=20261209-carousel">
   <script type="application/ld+json">{ld}</script>
 <style>
 .download-section{{padding:72px 0;background:#111;color:#fff}}
@@ -406,7 +414,7 @@ def page(locale, d):
 <body>
   <header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span>Pocket Word</a>
-    <div class="header-actions"><a href="#download">{e(d['download'])}</a><a href="#features">{e(d['nav_features'])}</a><a href="#company">{e(d['nav_company'])}</a>
+    <div class="header-actions"><a href="#download">{e(d['download'])}</a><a href="#features">{e(d['nav_features'])}</a>
       <nav class="language-nav" aria-label="Language">{language_links}</nav>
     </div>
   </div></header>
@@ -422,9 +430,14 @@ def page(locale, d):
       <div class="section-head"><div class="eyebrow">{e(d['features_eyebrow'])}</div><h2>{e(d['features_title'])}</h2><p>{e(d['features_intro'])}</p></div>
       <div class="feature-grid">{features}</div>
     </div></section>
-    <section class="gallery-section" id="preview"><div class="wrap">
+    <section class="gallery-section" id="preview" data-carousel><div class="wrap">
       <div class="section-head"><div class="eyebrow">{e(d['gallery_eyebrow'])}</div><h2 id="preview-title">{e(d['gallery_title'])}</h2><p>{e(d['gallery_intro'])}</p></div>
-      <div class="gallery gallery-jlpt" role="region" aria-labelledby="preview-title" tabindex="0">{shots}</div>
+      <div class="carousel-controls" hidden>
+        <button class="carousel-arrow" type="button" data-previous aria-label="{e(previous_label)}" aria-controls="preview-track"><span aria-hidden="true">←</span></button>
+        <div class="carousel-pagination"><div class="carousel-dots"></div><span class="carousel-count" aria-live="polite" aria-atomic="true"></span></div>
+        <button class="carousel-arrow" type="button" data-next aria-label="{e(next_label)}" aria-controls="preview-track"><span aria-hidden="true">→</span></button>
+      </div>
+      <div id="preview-track" class="gallery gallery-jlpt" role="region" aria-labelledby="preview-title" tabindex="0">{shots}</div>
     </div></section>
     <section class="gallery-section" id="hsk-preview"><div class="wrap">
       <div class="section-head"><div class="eyebrow">HSK Pocket Word</div><h2>{e(d['hsk_gallery_title'])}</h2><p>{e(d['hsk_gallery_intro'])}</p></div>
@@ -434,16 +447,9 @@ def page(locale, d):
       <div class="section-head"><div class="eyebrow">{e(d['faq_eyebrow'])}</div><h2>{e(d['faq_title'])}</h2></div>
       <div class="faq-list">{faq}</div>
     </div></section>
-    <section id="company"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">{e(d['company_eyebrow'])}</div><h2>{e(d['company_title'])}</h2><p>{e(d['company_intro'])}</p></div>
-      <div class="feature-grid">
-        <article class="feature"><h3>{e(d['company_name_label'])}</h3><p>Pocketword</p></article>
-        <article class="feature"><h3>{e(d['company_ceo_label'])}</h3><p>Jaelyung Kim</p></article>
-        <article class="feature"><h3>{e(d['company_contact_label'])}</h3><p><a href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a></p></article>
-      </div>
-    </div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div><p><strong>Pocketword</strong> · {e(d['footer_ceo'])} Jaelyung Kim</p><p class="small"><a href="mailto:pocketword.cs@pocketword.site">pocketword.cs@pocketword.site</a></p><p class="small">© 2026 Pocketword. All rights reserved.</p></div><div class="footer-links"><a href="mailto:pocketword.cs@pocketword.site">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div><p>© jaelyungkim 2026</p><p class="small"><a href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a></p></div><div class="footer-links"><a href="mailto:jaekim7724@gmail.com">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
+  <script src="/carousel.js?v=20261209" defer></script>
 </body>
 </html>
 """
