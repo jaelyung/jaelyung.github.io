@@ -449,7 +449,7 @@ def page(locale, d):
     </div></section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><div><p>© jaelyungkim 2026</p><p class="small"><a href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a></p></div><div class="footer-links"><a href="mailto:jaekim7724@gmail.com">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
-  <script src="/carousel.js?v=20261209-drag" defer></script>
+  <script src="/carousel.js?v=20261209-drag-focus" defer></script>
 </body>
 </html>
 """

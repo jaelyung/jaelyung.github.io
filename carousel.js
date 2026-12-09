@@ -58,7 +58,7 @@
     drag = { pointerId: event.pointerId, x: event.clientX, scrollLeft: track.scrollLeft, moved: false };
     track.classList.add('is-dragging');
     track.setPointerCapture(event.pointerId);
-    track.focus({ preventScroll: true });
+    if (document.activeElement === track) track.blur();
   });
   track.addEventListener('pointermove', event => {
     if (!drag || event.pointerId !== drag.pointerId) return;
