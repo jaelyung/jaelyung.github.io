@@ -13,6 +13,7 @@
   let destination = null;
   let frame = 0;
   let settleTimer;
+  let drag = null;
 
   function update() {
     active = positions.reduce((best, position, index) =>
@@ -49,7 +50,38 @@
     event.preventDefault();
     goTo(keys[event.key]);
   });
-  for (const type of ['pointerdown', 'wheel']) track.addEventListener(type, () => { destination = null; }, { passive: true });
+  track.addEventListener('pointerdown', event => {
+    destination = null;
+    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    event.preventDefault();
+    track.scrollTo({ left: track.scrollLeft, behavior: 'instant' });
+    drag = { pointerId: event.pointerId, x: event.clientX, scrollLeft: track.scrollLeft, moved: false };
+    track.classList.add('is-dragging');
+    track.setPointerCapture(event.pointerId);
+    track.focus({ preventScroll: true });
+  });
+  track.addEventListener('pointermove', event => {
+    if (!drag || event.pointerId !== drag.pointerId) return;
+    const distance = event.clientX - drag.x;
+    if (Math.abs(distance) > 4) drag.moved = true;
+    if (!drag.moved) return;
+    event.preventDefault();
+    track.scrollLeft = drag.scrollLeft - distance;
+  });
+  function finishDrag(event) {
+    if (!drag || (event.pointerId !== undefined && event.pointerId !== drag.pointerId)) return;
+    const { pointerId, moved } = drag;
+    drag = null;
+    update();
+    const nearest = active;
+    track.classList.remove('is-dragging');
+    if (track.hasPointerCapture(pointerId)) track.releasePointerCapture(pointerId);
+    if (moved) goTo(nearest);
+  }
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) track.addEventListener(type, finishDrag);
+  window.addEventListener('blur', finishDrag);
+  track.addEventListener('dragstart', event => event.preventDefault());
+  track.addEventListener('wheel', () => { destination = null; }, { passive: true });
   track.addEventListener('scroll', () => {
     if (!frame) frame = requestAnimationFrame(() => { frame = 0; update(); });
     clearTimeout(settleTimer);

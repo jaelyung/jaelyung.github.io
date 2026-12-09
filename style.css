@@ -28,3 +28,6 @@
 .carousel-arrow:disabled{color:#b8c1cf;background:#f5f7fa;cursor:default}
 @media(max-width:580px){.gallery-jlpt .shot{flex-basis:min(82%,300px)}}
 @media(prefers-reduced-motion:reduce){.carousel-arrow{transition:none}}
+
+@media(hover:hover) and (pointer:fine){.gallery-jlpt{cursor:grab}}
+.gallery-jlpt.is-dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none;-webkit-user-select:none}

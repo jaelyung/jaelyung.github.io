@@ -391,7 +391,7 @@ def page(locale, d):
   <meta property="og:image" content="{image}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/jlpt-pocket-word.png">
-  <link rel="stylesheet" href="/style.css?v=20261209-gallery">
+  <link rel="stylesheet" href="/style.css?v=20261209-drag">
   <script type="application/ld+json">{ld}</script>
 <style>
 .download-section{{padding:72px 0;background:#111;color:#fff}}
@@ -449,7 +449,7 @@ def page(locale, d):
     </div></section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><div><p>© jaelyungkim 2026</p><p class="small"><a href="mailto:jaekim7724@gmail.com">jaekim7724@gmail.com</a></p></div><div class="footer-links"><a href="mailto:jaekim7724@gmail.com">{e(d['contact'])}</a><a href="/jlpt/privacy/#{jlpt_policy_anchor}">{e(d['privacy_jlpt'])}</a><a href="/hsk/privacy/#{hsk_policy_anchor}">{e(hsk_policy_label)}</a></div></div></footer>
-  <script src="/carousel.js?v=20261209-gallery" defer></script>
+  <script src="/carousel.js?v=20261209-drag" defer></script>
 </body>
 </html>
 """
