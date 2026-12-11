@@ -166,6 +166,7 @@
     }
 
     .policy-section h3 {
+      scroll-margin-top: var(--policy-header-height, 300px);
       font-size: 17px;
       margin-top: 30px;
       margin-bottom: 8px;
@@ -233,7 +234,7 @@
   
       <header>
         <h1>개인정보 처리방침</h1>
-        <p class="updated">최종 업데이트: 2026년 11월 12일</p>
+        <p class="updated">최종 업데이트: 2026년 12월 11일</p>
       </header>
   
       <nav class="language-nav" aria-label="언어 선택">
@@ -254,11 +255,12 @@
         과정에서 처리될 수 있는 정보와 그 이용 목적을 안내합니다.
       </p>
 
+      <p><a class="text-link" href="#android-account-deletion">Android 계정 및 백업 삭제 요청</a></p>
+
       <h3>1. 앱에서 직접 수집하는 정보</h3>
 
       <p>
-        개발자는 회원가입, 로그인 또는 별도의 서버를 통해 사용자의 이름,
-        이메일 주소, 전화번호 등 개인을 직접 식별할 수 있는 정보를 수집하지 않습니다.
+        기본 학습 기능은 별도 회원가입이나 로그인 없이 사용할 수 있습니다. iOS 앱은 개발자가 운영하는 별도 회원 계정을 만들지 않습니다. Android에서 Google 클라우드 백업을 선택하면 아래와 같이 Google 로그인 정보와 학습 기록을 처리합니다.
       </p>
 
       <p>
@@ -288,6 +290,26 @@
       </p>
 
       <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a></p>
+
+      <h3>1.4. Google 로그인 및 학습 기록 백업(Android)</h3>
+
+      <p>
+        Android의 Google 클라우드 백업은 선택 기능입니다. Google로 로그인하면 Firebase Authentication이 Google 계정 식별자, Firebase 사용자 식별자와 Google에서 제공하는 이메일 주소·표시 이름·프로필 사진 URL 등의 기본 프로필 정보를 처리할 수 있습니다. 앱은 로그인된 백업 계정을 표시하고 본인 계정의 기록을 구분하는 데 이 정보를 사용하며, Google 비밀번호를 받지 않습니다.
+      </p>
+
+      <p>
+        Pro 이용권이 확인된 사용자는 단어 학습 진도, 정답·오답 및 학습 시간 기록, 복습 일정, 즐겨찾기, 오답 노트, 학습 회차, 조사·가나 퀴즈 기록, 라디오 상태와 일부 학습 설정을 Firebase Storage에 백업할 수 있습니다. 목적은 학습 기록 보관과 재설치 후 같은 Google 계정으로 복원하는 것입니다. 기기별 설치 식별자, 백업 수정 시각과 무결성 확인용 해시도 처리합니다. 학습 기록은 기기에도 유지되며 이 기능은 기기 간 실시간 동기화가 아닙니다.
+      </p>
+
+      <p>
+        백업은 개발자의 Google Firebase 프로젝트에서 처리됩니다. Storage의 백업 파일, Firestore의 구매 권한 기록과 Cloud Functions의 구매 검증은 미국 us-central1 리전을 사용합니다. Firebase Authentication 등 다른 Google 서비스는 Google의 서비스 정책과 처리 시설에 따라 정보를 처리할 수 있습니다. Firebase 서비스는 인증·보안·부정사용 방지·서버 실행 및 서비스 유지를 위해 IP 주소, 앱 식별자, SDK 버전·기기 플랫폼 등 요청 관련 기술정보도 처리할 수 있습니다. 앱과 서버 사이의 전송은 HTTPS로 보호되며, 계정별 접근 규칙으로 다른 사용자의 백업 접근을 제한합니다.
+      </p>
+
+      <h3>1.5. Google Play 결제 및 백업 권한 확인(Android)</h3>
+
+      <p>
+        Android 결제는 Google Play가 처리합니다. 앱은 이용권 제공·구매 복원을 위해 상품 식별자, 구매 토큰, 구매 상태와 서명 등을 확인합니다. 백업 업로드 전 구매 토큰과 상품 식별자를 개발자의 Cloud Functions로 보내 Google Play Developer API에서 평생 이용권 또는 기존 주간 구독의 유효성을 확인합니다. 서버에는 구매 토큰·Google 계정 식별자의 해시, Firebase 사용자 식별자, 상품 식별자와 권한 확인·만료 시각을 보관합니다. 구매 검증 서버는 구매 토큰 원문을 저장하거나 로그에 출력하지 않습니다. 구매 권한은 학습 백업 파일에 포함하지 않으며, 개발자는 카드 번호나 은행 계좌 등 결제 수단 정보를 받지 않습니다.
+      </p>
 
       <h3>2. 광고 서비스 및 제3자 서비스</h3>
 
@@ -379,7 +401,7 @@
       <h3>5. 개인정보의 보관, 삭제 및 국외 처리</h3>
 
       <p>
-        기기에 저장된 학습 데이터는 앱을 삭제하면 해당 기기에서 삭제됩니다. 앱 정리(오프로드)는 데이터 삭제와 다릅니다. iCloud 기록, 시스템 백업 및 Apple의 구매 기록은 별도로 남을 수 있습니다. 개발자는 학습 기록을 별도 운영 서버에 보관하지 않습니다.
+        기기의 학습 데이터, 클라우드 백업 및 스토어 구매 기록은 별도로 관리됩니다. iOS의 앱 정리(오프로드)는 데이터 삭제와 다르며, iCloud 기록·시스템 백업·Apple 구매 기록은 별도로 남을 수 있습니다. Android Google 백업의 보관과 삭제는 아래 항목을 따릅니다.
       </p>
 
       <p>
@@ -395,8 +417,24 @@
       </p>
 
       <p>
-        Google이 처리하는 정보에 대한 권리 행사·삭제 요청은 Google의 개인정보 보호 도구를 이용하거나 아래 개발자 이메일로 문의할 수 있습니다. 앱 내 별도 회원 계정이 없으므로 요청 대상 기록을 식별하기 위한 최소한의 추가 정보가 필요할 수 있습니다. 문의 시 제공한 이메일과 문의 내용은 답변 및 권리 요청 처리에 사용됩니다.
+        Google이 처리하는 정보에 대한 권리 행사·삭제 요청은 Google의 개인정보 보호 도구를 이용하거나 아래 개발자 이메일로 문의할 수 있습니다. 요청 대상 기록을 식별하기 위한 최소한의 추가 정보가 필요할 수 있습니다. 문의 시 제공한 이메일과 문의 내용은 답변 및 권리 요청 처리에 사용됩니다. Android 앱 계정과 백업 삭제는 아래 경로로 요청할 수 있습니다.
       </p>
+
+      <h3 id="android-account-deletion">5.1. Android 계정 및 클라우드 백업 보관·삭제</h3>
+
+      <p>
+        Android 앱 삭제, 로그아웃, 자동 백업 끄기 또는 Pro 이용 종료만으로 기존 클라우드 백업과 앱 계정이 삭제되지는 않습니다. 계정과 백업은 삭제 요청 전까지 보관됩니다. 설정의 학습 기록 백업 화면에서 “앱 계정·클라우드 백업 삭제”를 선택하고 다시 로그인하면 해당 Firebase 앱 계정과 계정의 클라우드 백업을 삭제합니다. 연결된 서버 구매 권한·구매 연결 기록도 삭제 절차에 따라 정리됩니다. 기기에 남은 학습 기록과 Google 계정 자체는 삭제하지 않습니다.
+      </p>
+
+      <p>
+        현재 Storage의 복구용 삭제 보관 정책에 따라 삭제하거나 덮어쓴 백업 파일 사본은 해당 시점부터 7일 동안 복구용으로 남을 수 있습니다. 이 기간의 사본은 앱의 일반 복원 대상이 아닙니다. 계정 삭제는 Google Play 구매 기록 삭제·환불·기존 구독 해지를 의미하지 않으며, 구독은 Google Play에서 별도로 관리합니다. 이후 같은 Google 계정으로 다시 가입하고 백업을 켜면 기기에 남은 기록이 새로 업로드될 수 있습니다.
+      </p>
+
+      <p>
+        앱에서 직접 삭제하면 이메일 요청은 필요하지 않습니다. 이메일은 앱을 사용할 수 없을 때 JLPT Pocket Word의 Android 앱 계정 및 클라우드 백업 삭제를 요청하는 대체 경로입니다. 아래 링크로 백업에 사용한 Google 계정의 이메일 주소와 삭제 요청을 보내 주세요. 본인 확인 후 해당 앱 계정·백업 및 연결된 서버 구매 권한 기록을 삭제하고 처리 결과를 안내합니다. 요청 처리에 필요한 최소한의 계정 확인 정보만 요청하며, 비밀번호나 인증 코드는 보내지 마세요.
+      </p>
+
+      <p><a class="text-link" href="mailto:jaekim7724@gmail.com?subject=JLPT%20Pocket%20Word%20Android%20%EA%B3%84%EC%A0%95%20%EB%B0%8F%20%EB%B0%B1%EC%97%85%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">이메일로 계정 및 백업 삭제 요청</a></p>
 
       <h3>6. 개인정보 처리방침의 변경</h3>
 
@@ -428,7 +466,7 @@
     <section class="policy-section" id="en" lang="en">
       <h2>English</h2>
 
-      <p class="updated">Last updated: November 12, 2026</p>
+      <p class="updated">Last updated: December 11, 2026</p>
 
       <p>
         Pocketword (CEO: Jaelyung Kim) ("Developer") values the privacy
@@ -436,12 +474,12 @@
         information may be processed when you use the App and how it may be used.
       </p>
 
+      <p><a class="text-link" href="#android-account-deletion-en">Request deletion of your Android account and backups</a></p>
+
       <h3>1. Information Collected Directly by the App</h3>
 
       <p>
-        The Developer does not require account registration or login and does not
-        directly collect personally identifiable information such as your name,
-        email address, or phone number through a Developer-operated server.
+        Core learning features are available without account registration or login. The iOS App does not create a separate Developer-operated user account. If you choose Google cloud backup on Android, Google sign-in information and learning records are processed as described below.
       </p>
 
       <p>
@@ -471,6 +509,26 @@
       </p>
 
       <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></p>
+
+      <h3>1.4. Google Sign-In and Learning Record Backup (Android)</h3>
+
+      <p>
+        Google cloud backup on Android is optional. When you sign in with Google, Firebase Authentication may process your Google account identifier, Firebase user identifier, and basic profile information supplied by Google, such as your email address, display name, and profile photo URL. The App uses this information to show the signed-in backup account and distinguish your records from other accounts. It does not receive your Google password.
+      </p>
+
+      <p>
+        Users with verified Pro access can back up word progress, answer and study-time records, review schedules, favorites, wrong-answer notes, study cycles, particle and kana quiz records, radio state, and certain learning preferences to Firebase Storage. This preserves learning records and restores them after reinstallation using the same Google account. A per-installation identifier, backup modification times, and integrity hashes are also processed. Learning records remain on your device; this feature is not real-time synchronization between devices.
+      </p>
+
+      <p>
+        Backups are processed in the Developer’s Google Firebase project. Storage backup files, Firestore purchase-entitlement records, and Cloud Functions purchase verification use the us-central1 region in the United States. Other Google services, including Firebase Authentication, may process information under Google’s service policies and in its processing facilities. Firebase services may also process IP addresses, app identifiers, and technical request information such as SDK versions and device platforms for authentication, security, abuse prevention, backend execution, and service maintenance. App-to-server transfers use HTTPS, and account-based access rules restrict other users’ access to your backups.
+      </p>
+
+      <h3>1.5. Google Play Payments and Backup Entitlement Verification (Android)</h3>
+
+      <p>
+        Google Play processes Android payments. To provide access and restore purchases, the App checks information such as product identifiers, purchase tokens, purchase status, and signatures. Before uploading a backup, it sends purchase tokens and product identifiers to the Developer’s Cloud Functions to verify a lifetime purchase or an existing weekly subscription using the Google Play Developer API. The server retains hashes of purchase tokens and Google account identifiers, Firebase user identifiers, product identifiers, and entitlement verification and expiration times. The purchase verifier does not retain or log raw purchase tokens. Purchase entitlements are not included in learning backup files, and the Developer does not receive card numbers or bank account details.
+      </p>
 
       <h3>2. Advertising and Third-Party Services</h3>
 
@@ -566,7 +624,7 @@
       <h3>5. Data Retention, Deletion, and International Processing</h3>
 
       <p>
-        Deleting the App removes its learning data from that device. Offloading the App is different from deleting it. iCloud records, system backups, and Apple purchase records may remain separately. The Developer does not keep learning records on a separate Developer-operated server.
+        On-device learning data, cloud backups, and store purchase records are managed separately. On iOS, offloading the App is different from deleting its data; iCloud records, system backups, and Apple purchase records may remain separately. Android Google backup retention and deletion are described below.
       </p>
 
       <p>
@@ -582,8 +640,24 @@
       </p>
 
       <p>
-        For rights or deletion requests concerning Google-processed information, use Google’s privacy tools or contact the Developer by email below. As the App has no separate user account, minimal additional information may be needed to identify the records concerned. Email addresses and messages you provide when contacting the Developer are used to respond and handle your request.
+        For rights or deletion requests concerning Google-processed information, use Google’s privacy tools or contact the Developer by email below. Minimal additional information may be needed to identify the records concerned. Email addresses and messages you provide when contacting the Developer are used to respond and handle your request. Use the following routes to request deletion of your Android app account and backups.
       </p>
+
+      <h3 id="android-account-deletion-en">5.1. Android Account and Cloud Backup Retention and Deletion</h3>
+
+      <p>
+        Uninstalling the Android App, signing out, turning off automatic backup, or ending Pro access does not delete existing cloud backups or the app account. The account and backups are retained until you request deletion. In the learning record backup screen under Settings, choose “Delete app account and cloud backups” and sign in again to delete the Firebase app account and its cloud backups. Associated server entitlement and purchase-link records are also cleaned up as part of deletion. Learning records on your device and your Google account itself are not deleted.
+      </p>
+
+      <p>
+        Under the current Storage soft-delete policy, copies of deleted or overwritten backup files may remain recoverable for 7 days from deletion or overwrite. These copies are not available through normal in-app restoration. Account deletion does not delete Google Play purchase records, issue a refund, or cancel an existing subscription; manage subscriptions separately in Google Play. If you later sign up again with the same Google account and enable backup, records remaining on your device may be uploaded again.
+      </p>
+
+      <p>
+        No email request is needed when you delete your account directly in the App. Email is an alternative way to request deletion of your JLPT Pocket Word Android app account and cloud backups when you cannot use the App. Use the link below to send your request and the email address of the Google account used for backup. After verifying ownership, the Developer deletes the app account, backups, and associated server entitlement records and informs you of the outcome. Only the minimum account-verification information needed to handle the request will be requested. Do not send passwords or verification codes.
+      </p>
+
+      <p><a class="text-link" href="mailto:jaekim7724@gmail.com?subject=JLPT%20Pocket%20Word%20Android%20account%20and%20backup%20deletion%20request">Request account and backup deletion by email</a></p>
 
       <h3>6. Changes to This Policy</h3>
 
@@ -615,7 +689,7 @@
     <section class="policy-section" id="zh-cn" lang="zh-CN">
       <h2>简体中文</h2>
 
-      <p class="updated">最后更新：2026年11月12日</p>
+      <p class="updated">最后更新：2026年12月11日</p>
 
       <p>
         Pocketword（负责人：Jaelyung Kim，以下简称“开发者”）重视 JLPT口袋单词：掌上日语单词本
@@ -623,11 +697,12 @@
         信息以及这些信息的使用方式。
       </p>
 
+      <p><a class="text-link" href="#android-account-deletion-zh-cn">申请删除 Android 账户及备份</a></p>
+
       <h3>1. 本应用直接收集的信息</h3>
 
       <p>
-        开发者不要求用户注册账户或登录，也不会通过开发者运营的服务器直接收集您的
-        姓名、电子邮件地址、电话号码等可用于识别个人身份的信息。
+        基本学习功能无需注册账户或登录即可使用。iOS 应用不会创建由开发者单独运营的用户账户。如果您选择使用 Android 的 Google 云端备份，应用会按下文说明处理 Google 登录信息和学习记录。
       </p>
 
       <p>
@@ -657,6 +732,26 @@
       </p>
 
       <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 隐私政策</a></p>
+
+      <h3>1.4. Google 登录及学习记录备份（Android）</h3>
+
+      <p>
+        Android 的 Google 云端备份为可选功能。使用 Google 登录时，Firebase Authentication 可能处理您的 Google 账户标识符、Firebase 用户标识符，以及 Google 提供的电子邮件地址、显示名称、个人资料照片 URL 等基本资料。应用使用这些信息显示已登录的备份账户，并区分不同账户的记录，不会获取您的 Google 密码。
+      </p>
+
+      <p>
+        已验证 Pro 使用权的用户可以将单词进度、答题与学习时长记录、复习计划、收藏、错题笔记、学习轮次、助词及假名测验记录、广播状态和部分学习设置备份到 Firebase Storage。目的是保存学习记录，并在重新安装后通过同一 Google 账户恢复。应用还会处理每次安装的标识符、备份修改时间和完整性校验哈希。学习记录仍保留在设备上，此功能不提供设备间实时同步。
+      </p>
+
+      <p>
+        备份通过开发者的 Google Firebase 项目处理。Storage 备份文件、Firestore 购买权限记录及 Cloud Functions 购买验证使用美国 us-central1 区域。Firebase Authentication 等其他 Google 服务可能依照 Google 服务政策在其处理设施中处理信息。为进行身份验证、保障安全、防止滥用、运行后端及维护服务，Firebase 服务还可能处理 IP 地址、应用标识符以及 SDK 版本、设备平台等请求相关技术信息。应用与服务器之间通过 HTTPS 传输，并使用按账户划分的访问规则限制其他用户访问您的备份。
+      </p>
+
+      <h3>1.5. Google Play 付款及备份权限验证（Android）</h3>
+
+      <p>
+        Android 付款由 Google Play 处理。为提供使用权及恢复购买，应用会检查商品标识符、购买令牌、购买状态和签名等信息。上传备份前，应用将购买令牌及商品标识符发送至开发者的 Cloud Functions，通过 Google Play Developer API 验证终身使用权或已有每周订阅。服务器保存购买令牌与 Google 账户标识符的哈希、Firebase 用户标识符、商品标识符，以及权限验证和到期时间。购买验证服务不会保存或在日志中输出购买令牌原文。购买权限不包含在学习备份文件中，开发者不会获取银行卡号或银行账户信息。
+      </p>
 
       <h3>2. 广告服务及第三方服务</h3>
 
@@ -744,7 +839,7 @@
       <h3>5. 数据保留、删除及跨境处理</h3>
 
       <p>
-        删除应用会移除该设备上的应用学习数据。“卸载 App”（保留数据）与删除应用不同。iCloud 记录、系统备份及 Apple 购买记录可能另行保留。开发者不会在单独运营的服务器上保存学习记录。
+        设备上的学习数据、云端备份及商店购买记录分别管理。iOS 的“卸载 App”（保留数据）与删除数据不同；iCloud 记录、系统备份及 Apple 购买记录可能另行保留。Android Google 备份的保留和删除方式如下。
       </p>
 
       <p>
@@ -760,8 +855,24 @@
       </p>
 
       <p>
-        有关 Google 所处理信息的权利或删除请求，可使用 Google 隐私工具或通过下方邮箱联系开发者。由于应用没有独立用户账户，可能需要最少量的额外信息来识别相关记录。您联系开发者时提供的电子邮箱和消息内容用于回复及处理请求。
+        有关 Google 所处理信息的权利或删除请求，可使用 Google 隐私工具或通过下方邮箱联系开发者。可能需要最少量的额外信息来识别相关记录。您联系开发者时提供的电子邮箱和消息内容用于回复及处理请求。Android 应用账户及备份可通过以下途径申请删除。
       </p>
+
+      <h3 id="android-account-deletion-zh-cn">5.1. Android 账户及云端备份的保留与删除</h3>
+
+      <p>
+        卸载 Android 应用、退出登录、关闭自动备份或停止使用 Pro，不会删除已有云端备份或应用账户。账户和备份将保留至您申请删除。在设置的学习记录备份页面选择“删除应用账户和云端备份”并重新登录，即可删除相应 Firebase 应用账户及其云端备份。相关服务器权限及购买关联记录也会在删除流程中清理。设备上的学习记录及 Google 账户本身不会被删除。
+      </p>
+
+      <p>
+        按照当前 Storage 软删除政策，被删除或覆盖的备份文件副本可能自删除或覆盖之日起保留 7 天以供恢复。这些副本不属于应用内正常恢复的范围。删除账户不会删除 Google Play 购买记录、触发退款或取消已有订阅；请在 Google Play 中另行管理订阅。此后若使用同一 Google 账户重新注册并开启备份，设备上保留的记录可能再次上传。
+      </p>
+
+      <p>
+        在应用内直接删除账户时，无需发送电子邮件。无法使用应用时，您可以通过电子邮件申请删除 JLPT Pocket Word 的 Android 应用账户及云端备份，作为替代方式。请通过下方链接发送删除请求，并提供备份所用 Google 账户的电子邮件地址。开发者核实账户归属后，会删除应用账户、备份及相关服务器购买权限记录，并通知处理结果。仅会要求处理请求所需的最少账户验证信息，请勿发送密码或验证码。
+      </p>
+
+      <p><a class="text-link" href="mailto:jaekim7724@gmail.com?subject=JLPT%20Pocket%20Word%20Android%20%E8%B4%A6%E6%88%B7%E5%8F%8A%E5%A4%87%E4%BB%BD%E5%88%A0%E9%99%A4%E7%94%B3%E8%AF%B7">通过电子邮件申请删除账户及备份</a></p>
 
       <h3>6. 本政策的变更</h3>
 
@@ -791,7 +902,7 @@
     <section class="policy-section" id="zh-tw" lang="zh-TW">
       <h2>繁體中文</h2>
 
-      <p class="updated">最後更新：2026年11月12日</p>
+      <p class="updated">最後更新：2026年12月11日</p>
 
       <p>
         Pocketword（負責人：Jaelyung Kim，以下簡稱「開發者」）重視 JLPT 口袋單字：日文學習與日檢
@@ -799,11 +910,12 @@
         可能受到處理的資訊，以及這些資訊的使用方式。
       </p>
 
+      <p><a class="text-link" href="#android-account-deletion-zh-tw">申請刪除 Android 帳號及備份</a></p>
+
       <h3>1. 本應用程式直接收集的資訊</h3>
 
       <p>
-        開發者不要求使用者註冊帳號或登入，也不會透過開發者營運的伺服器直接收集您的
-        姓名、電子郵件地址、電話號碼等可用於識別個人身分的資訊。
+        基本學習功能無須註冊帳號或登入即可使用。iOS 應用程式不會建立由開發者另外營運的使用者帳號。如果您選擇使用 Android 的 Google 雲端備份，應用程式會依下文說明處理 Google 登入資訊和學習紀錄。
       </p>
 
       <p>
@@ -833,6 +945,26 @@
       </p>
 
       <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 隱私權政策</a></p>
+
+      <h3>1.4. Google 登入及學習紀錄備份（Android）</h3>
+
+      <p>
+        Android 的 Google 雲端備份為選用功能。使用 Google 登入時，Firebase Authentication 可能處理您的 Google 帳號識別碼、Firebase 使用者識別碼，以及 Google 提供的電子郵件地址、顯示名稱、個人資料照片 URL 等基本資料。應用程式使用這些資訊顯示已登入的備份帳號，並區分不同帳號的紀錄，不會取得您的 Google 密碼。
+      </p>
+
+      <p>
+        已驗證 Pro 使用權的使用者可以將單字進度、答題與學習時間紀錄、複習排程、收藏、錯題筆記、學習輪次、助詞及假名測驗紀錄、廣播狀態和部分學習設定備份至 Firebase Storage。目的是保留學習紀錄，並在重新安裝後透過同一 Google 帳號還原。應用程式也會處理每次安裝的識別碼、備份修改時間及完整性檢查雜湊。學習紀錄仍保留在裝置上，此功能不提供裝置間即時同步。
+      </p>
+
+      <p>
+        備份透過開發者的 Google Firebase 專案處理。Storage 備份檔案、Firestore 購買權限紀錄及 Cloud Functions 購買驗證使用美國 us-central1 區域。Firebase Authentication 等其他 Google 服務可能依照 Google 服務政策在其處理設施中處理資訊。為進行身分驗證、保障安全、防止濫用、執行後端及維護服務，Firebase 服務也可能處理 IP 位址、應用程式識別碼，以及 SDK 版本、裝置平台等請求相關技術資訊。應用程式與伺服器之間透過 HTTPS 傳輸，並使用依帳號區分的存取規則限制其他使用者存取您的備份。
+      </p>
+
+      <h3>1.5. Google Play 付款及備份權限驗證（Android）</h3>
+
+      <p>
+        Android 付款由 Google Play 處理。為提供使用權及回復購買，應用程式會檢查商品識別碼、購買權杖、購買狀態及簽章等資訊。上傳備份前，應用程式會將購買權杖及商品識別碼傳送至開發者的 Cloud Functions，透過 Google Play Developer API 驗證終身使用權或既有每週訂閱。伺服器保留購買權杖與 Google 帳號識別碼的雜湊、Firebase 使用者識別碼、商品識別碼，以及權限驗證和到期時間。購買驗證服務不會保存或在記錄中輸出購買權杖原文。購買權限不包含在學習備份檔案中，開發者不會取得信用卡號或銀行帳戶資料。
+      </p>
 
       <h3>2. 廣告服務及第三方服務</h3>
 
@@ -920,7 +1052,7 @@
       <h3>5. 資料保留、刪除及跨境處理</h3>
 
       <p>
-        刪除應用程式會移除該裝置上的應用程式學習資料。「卸載 App」（保留資料）與刪除應用程式不同。iCloud 紀錄、系統備份及 Apple 購買紀錄可能另行保留。開發者不會在另外營運的伺服器上儲存學習紀錄。
+        裝置上的學習資料、雲端備份及商店購買紀錄分別管理。iOS 的「卸載 App」（保留資料）與刪除資料不同；iCloud 紀錄、系統備份及 Apple 購買紀錄可能另行保留。Android Google 備份的保留與刪除方式如下。
       </p>
 
       <p>
@@ -936,8 +1068,24 @@
       </p>
 
       <p>
-        有關 Google 所處理資訊的權利或刪除請求，可使用 Google 隱私工具或透過下方電子郵件聯絡開發者。由於應用程式沒有獨立使用者帳號，可能需要最少量的額外資訊來識別相關紀錄。您聯絡開發者時提供的電子郵件和訊息內容用於回覆及處理請求。
+        有關 Google 所處理資訊的權利或刪除請求，可使用 Google 隱私工具或透過下方電子郵件聯絡開發者。可能需要最少量的額外資訊來識別相關紀錄。您聯絡開發者時提供的電子郵件和訊息內容用於回覆及處理請求。Android 應用程式帳號及備份可透過以下途徑申請刪除。
       </p>
+
+      <h3 id="android-account-deletion-zh-tw">5.1. Android 帳號及雲端備份的保留與刪除</h3>
+
+      <p>
+        刪除 Android 應用程式、登出、關閉自動備份或停止使用 Pro，不會刪除既有雲端備份或應用程式帳號。帳號和備份會保留至您申請刪除。在設定的學習紀錄備份頁面選擇「刪除應用程式帳戶與雲端備份」並重新登入，即可刪除相應 Firebase 應用程式帳號及其雲端備份。相關伺服器權限及購買連結紀錄也會在刪除流程中清理。裝置上的學習紀錄及 Google 帳號本身不會被刪除。
+      </p>
+
+      <p>
+        依照目前 Storage 軟刪除政策，被刪除或覆寫的備份檔案副本可能自刪除或覆寫之日起保留 7 天以供復原。這些副本不屬於應用程式內一般還原的範圍。刪除帳號不會刪除 Google Play 購買紀錄、觸發退款或取消既有訂閱；請在 Google Play 另行管理訂閱。之後若使用同一 Google 帳號重新註冊並開啟備份，裝置上保留的紀錄可能再次上傳。
+      </p>
+
+      <p>
+        在應用程式內直接刪除帳號時，無須寄送電子郵件。無法使用應用程式時，您可以透過電子郵件申請刪除 JLPT Pocket Word 的 Android 應用程式帳號及雲端備份，作為替代方式。請透過下方連結寄送刪除請求，並提供備份所用 Google 帳號的電子郵件地址。開發者確認帳號歸屬後，會刪除應用程式帳號、備份及相關伺服器購買權限紀錄，並通知處理結果。僅會要求處理請求所需的最少帳號驗證資訊，請勿寄送密碼或驗證碼。
+      </p>
+
+      <p><a class="text-link" href="mailto:jaekim7724@gmail.com?subject=JLPT%20Pocket%20Word%20Android%20%E5%B8%B3%E8%99%9F%E5%8F%8A%E5%82%99%E4%BB%BD%E5%88%AA%E9%99%A4%E7%94%B3%E8%AB%8B">透過電子郵件申請刪除帳號及備份</a></p>
 
       <h3>6. 本政策的變更</h3>
 
@@ -967,7 +1115,7 @@
     <section class="policy-section" id="vi" lang="vi">
       <h2>Tiếng Việt</h2>
 
-      <p class="updated">Cập nhật lần cuối: ngày 12 tháng 11 năm 2026</p>
+      <p class="updated">Cập nhật lần cuối: ngày 11 tháng 12 năm 2026</p>
 
       <p>
         Pocketword (người đại diện: Jaelyung Kim, sau đây gọi là “Nhà phát triển”) coi trọng
@@ -976,12 +1124,12 @@
         bạn sử dụng Ứng dụng và cách các thông tin đó có thể được sử dụng.
       </p>
 
+      <p><a class="text-link" href="#android-account-deletion-vi">Yêu cầu xóa tài khoản Android và bản sao lưu</a></p>
+
       <h3>1. Thông tin được Ứng dụng thu thập trực tiếp</h3>
 
       <p>
-        Nhà phát triển không yêu cầu đăng ký tài khoản hoặc đăng nhập và không trực tiếp
-        thu thập thông tin nhận dạng cá nhân như tên, địa chỉ email hoặc số điện thoại
-        của bạn thông qua máy chủ do Nhà phát triển vận hành.
+        Bạn có thể dùng các tính năng học tập cơ bản mà không cần đăng ký tài khoản hoặc đăng nhập. Ứng dụng iOS không tạo tài khoản người dùng riêng do Nhà phát triển vận hành. Nếu chọn sao lưu đám mây Google trên Android, thông tin đăng nhập Google và bản ghi học tập được xử lý như mô tả bên dưới.
       </p>
 
       <p>
@@ -1011,6 +1159,26 @@
       </p>
 
       <p><a class="text-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư Apple</a></p>
+
+      <h3>1.4. Đăng nhập Google và sao lưu bản ghi học tập (Android)</h3>
+
+      <p>
+        Sao lưu đám mây Google trên Android là tính năng tùy chọn. Khi bạn đăng nhập bằng Google, Firebase Authentication có thể xử lý mã định danh tài khoản Google, mã định danh người dùng Firebase và thông tin hồ sơ cơ bản do Google cung cấp, như địa chỉ email, tên hiển thị và URL ảnh hồ sơ. Ứng dụng dùng thông tin này để hiển thị tài khoản sao lưu đã đăng nhập và phân biệt bản ghi giữa các tài khoản. Ứng dụng không nhận mật khẩu Google của bạn.
+      </p>
+
+      <p>
+        Người dùng có quyền Pro đã được xác minh có thể sao lưu tiến độ từ vựng, bản ghi trả lời và thời gian học, lịch ôn tập, mục yêu thích, sổ từ sai, chu kỳ học, bản ghi bài kiểm tra trợ từ và kana, trạng thái radio cùng một số tùy chọn học tập lên Firebase Storage. Mục đích là lưu giữ bản ghi học tập và khôi phục sau khi cài đặt lại bằng cùng tài khoản Google. Mã định danh riêng cho mỗi lần cài đặt, thời điểm sửa đổi bản sao lưu và mã băm kiểm tra tính toàn vẹn cũng được xử lý. Bản ghi học tập vẫn được giữ trên thiết bị; đây không phải tính năng đồng bộ thời gian thực giữa các thiết bị.
+      </p>
+
+      <p>
+        Bản sao lưu được xử lý trong dự án Google Firebase của Nhà phát triển. Tệp sao lưu Storage, bản ghi quyền mua hàng Firestore và việc xác minh mua hàng bằng Cloud Functions sử dụng khu vực us-central1 tại Hoa Kỳ. Các dịch vụ Google khác, bao gồm Firebase Authentication, có thể xử lý thông tin theo chính sách dịch vụ và tại cơ sở xử lý của Google. Các dịch vụ Firebase cũng có thể xử lý địa chỉ IP, mã định danh ứng dụng và thông tin kỹ thuật của yêu cầu như phiên bản SDK, nền tảng thiết bị để xác thực, bảo mật, ngăn chặn lạm dụng, thực thi phía máy chủ và duy trì dịch vụ. Dữ liệu giữa ứng dụng và máy chủ được truyền qua HTTPS; quy tắc truy cập theo tài khoản hạn chế người dùng khác truy cập bản sao lưu của bạn.
+      </p>
+
+      <h3>1.5. Thanh toán Google Play và xác minh quyền sao lưu (Android)</h3>
+
+      <p>
+        Google Play xử lý thanh toán trên Android. Để cấp quyền sử dụng và khôi phục giao dịch, ứng dụng kiểm tra thông tin như mã sản phẩm, mã thông báo mua hàng, trạng thái mua hàng và chữ ký. Trước khi tải bản sao lưu lên, ứng dụng gửi mã thông báo mua hàng và mã sản phẩm đến Cloud Functions của Nhà phát triển để xác minh quyền trọn đời hoặc gói đăng ký hằng tuần hiện có qua Google Play Developer API. Máy chủ lưu mã băm của mã thông báo mua hàng và mã định danh tài khoản Google, mã định danh người dùng Firebase, mã sản phẩm, thời điểm xác minh và hết hạn quyền. Dịch vụ xác minh không lưu hoặc ghi nhật ký mã thông báo mua hàng gốc. Quyền mua hàng không nằm trong tệp sao lưu học tập, và Nhà phát triển không nhận số thẻ hoặc thông tin tài khoản ngân hàng.
+      </p>
 
       <h3>2. Dịch vụ quảng cáo và dịch vụ của bên thứ ba</h3>
 
@@ -1105,7 +1273,7 @@
       <h3>5. Lưu giữ, xóa và xử lý dữ liệu ở nước ngoài</h3>
 
       <p>
-        Xóa ứng dụng sẽ xóa dữ liệu học tập của ứng dụng trên thiết bị đó. Gỡ bỏ ứng dụng nhưng giữ dữ liệu khác với xóa ứng dụng. Bản ghi iCloud, bản sao lưu hệ thống và bản ghi mua hàng Apple có thể vẫn được lưu riêng. Nhà phát triển không lưu bản ghi học tập trên máy chủ riêng do mình vận hành.
+        Dữ liệu học tập trên thiết bị, bản sao lưu đám mây và bản ghi mua hàng của cửa hàng được quản lý riêng. Trên iOS, gỡ bỏ ứng dụng nhưng giữ dữ liệu khác với xóa dữ liệu; bản ghi iCloud, bản sao lưu hệ thống và bản ghi mua hàng Apple có thể vẫn được lưu riêng. Việc lưu giữ và xóa bản sao lưu Google trên Android được mô tả bên dưới.
       </p>
 
       <p>
@@ -1121,8 +1289,24 @@
       </p>
 
       <p>
-        Đối với yêu cầu thực hiện quyền hoặc xóa thông tin Google xử lý, hãy dùng công cụ quyền riêng tư của Google hoặc liên hệ Nhà phát triển qua email bên dưới. Vì ứng dụng không có tài khoản người dùng riêng, có thể cần thêm thông tin tối thiểu để xác định bản ghi liên quan. Địa chỉ email và nội dung bạn gửi khi liên hệ được dùng để trả lời và xử lý yêu cầu.
+        Đối với yêu cầu thực hiện quyền hoặc xóa thông tin Google xử lý, hãy dùng công cụ quyền riêng tư của Google hoặc liên hệ Nhà phát triển qua email bên dưới. Có thể cần thêm thông tin tối thiểu để xác định bản ghi liên quan. Địa chỉ email và nội dung bạn gửi khi liên hệ được dùng để trả lời và xử lý yêu cầu. Bạn có thể yêu cầu xóa tài khoản ứng dụng Android và bản sao lưu qua các cách sau.
       </p>
+
+      <h3 id="android-account-deletion-vi">5.1. Lưu giữ và xóa tài khoản Android cùng bản sao lưu đám mây</h3>
+
+      <p>
+        Gỡ cài đặt ứng dụng Android, đăng xuất, tắt sao lưu tự động hoặc ngừng dùng Pro không xóa bản sao lưu đám mây hiện có hay tài khoản ứng dụng. Tài khoản và bản sao lưu được giữ cho đến khi bạn yêu cầu xóa. Trong màn hình sao lưu bản ghi học tập ở phần Cài đặt, chọn “Xóa tài khoản ứng dụng và bản sao lưu đám mây” rồi đăng nhập lại để xóa tài khoản ứng dụng Firebase và các bản sao lưu của tài khoản đó. Bản ghi quyền và liên kết mua hàng trên máy chủ cũng được dọn dẹp trong quy trình xóa. Bản ghi học tập trên thiết bị và chính tài khoản Google của bạn không bị xóa.
+      </p>
+
+      <p>
+        Theo chính sách xóa mềm hiện tại của Storage, bản sao của tệp sao lưu đã xóa hoặc ghi đè có thể vẫn được giữ để phục hồi trong 7 ngày kể từ khi xóa hoặc ghi đè. Các bản sao này không thể khôi phục qua quy trình thông thường trong ứng dụng. Xóa tài khoản không xóa bản ghi mua hàng Google Play, hoàn tiền hoặc hủy gói đăng ký hiện có; hãy quản lý đăng ký riêng trên Google Play. Nếu sau đó đăng ký lại bằng cùng tài khoản Google và bật sao lưu, bản ghi còn trên thiết bị có thể được tải lên lại.
+      </p>
+
+      <p>
+        Bạn không cần gửi email khi xóa tài khoản trực tiếp trong ứng dụng. Email là cách thay thế để yêu cầu xóa tài khoản ứng dụng Android và bản sao lưu đám mây của JLPT Pocket Word khi không thể dùng ứng dụng. Dùng liên kết bên dưới để gửi yêu cầu và địa chỉ email của tài khoản Google đã dùng để sao lưu. Sau khi xác minh quyền sở hữu, Nhà phát triển sẽ xóa tài khoản ứng dụng, bản sao lưu và bản ghi quyền mua hàng liên quan trên máy chủ, rồi thông báo kết quả. Chỉ thông tin xác minh tài khoản tối thiểu cần thiết để xử lý yêu cầu mới được yêu cầu. Không gửi mật khẩu hoặc mã xác minh.
+      </p>
+
+      <p><a class="text-link" href="mailto:jaekim7724@gmail.com?subject=Y%C3%AAu%20c%E1%BA%A7u%20x%C3%B3a%20t%C3%A0i%20kho%E1%BA%A3n%20Android%20v%C3%A0%20b%E1%BA%A3n%20sao%20l%C6%B0u%20JLPT%20Pocket%20Word">Yêu cầu xóa tài khoản và bản sao lưu qua email</a></p>
 
       <h3>6. Thay đổi đối với Chính sách này</h3>
 
@@ -1156,18 +1340,19 @@
   <script>
     const languageLinks = document.querySelectorAll(".language-nav a");
     const titles = {
-      ko: ["개인정보 처리방침", "JLPT 포켓 단어: 내 손안의 일본어 단어장 개인정보 처리방침", "최종 업데이트: 2026년 11월 12일", "ko", "JLPT 포켓 단어: 내 손안의 일본어 단어장"],
-      en: ["Privacy Policy", "JLPT Pocket Word Privacy Policy", "Last updated: November 12, 2026", "en", "JLPT Pocket Word"],
-      "zh-cn": ["隐私政策", "JLPT口袋单词：掌上日语单词本 隐私政策", "最后更新：2026年11月12日", "zh-CN", "JLPT口袋单词：掌上日语单词本"],
-      "zh-tw": ["隱私權政策", "JLPT 口袋單字：日文學習與日檢 隱私權政策", "最後更新：2026年11月12日", "zh-TW", "JLPT 口袋單字：日文學習與日檢"],
-      vi: ["Chính sách quyền riêng tư", "Chính sách quyền riêng tư của JLPT Pocket Word: Tiếng Nhật", "Cập nhật lần cuối: ngày 12 tháng 11 năm 2026", "vi", "JLPT Pocket Word: Tiếng Nhật"]
+      ko: ["개인정보 처리방침", "JLPT 포켓 단어: 내 손안의 일본어 단어장 개인정보 처리방침", "최종 업데이트: 2026년 12월 11일", "ko", "JLPT 포켓 단어: 내 손안의 일본어 단어장"],
+      en: ["Privacy Policy", "JLPT Pocket Word Privacy Policy", "Last updated: December 11, 2026", "en", "JLPT Pocket Word"],
+      "zh-cn": ["隐私政策", "JLPT口袋单词：掌上日语单词本 隐私政策", "最后更新：2026年12月11日", "zh-CN", "JLPT口袋单词：掌上日语单词本"],
+      "zh-tw": ["隱私權政策", "JLPT 口袋單字：日文學習與日檢 隱私權政策", "最後更新：2026年12月11日", "zh-TW", "JLPT 口袋單字：日文學習與日檢"],
+      vi: ["Chính sách quyền riêng tư", "Chính sách quyền riêng tư của JLPT Pocket Word: Tiếng Nhật", "Cập nhật lần cuối: ngày 11 tháng 12 năm 2026", "vi", "JLPT Pocket Word: Tiếng Nhật"]
     };
     const policyHeader = document.querySelector(".policy-header");
     function syncHeaderHeight() {
       document.documentElement.style.setProperty("--policy-header-height", Math.ceil(policyHeader.getBoundingClientRect().height + 12) + "px");
     }
     function updateLanguageNav() {
-      const key = titles[location.hash.slice(1)] ? location.hash.slice(1) : "ko";
+      const target = document.getElementById(location.hash.slice(1));
+      const key = target?.closest(".policy-section")?.id || "ko";
       const selected = "#" + key;
       languageLinks.forEach((link) => {
         if (link.getAttribute("href") === selected) link.setAttribute("aria-current", "location");
@@ -1180,7 +1365,7 @@
       document.querySelector(".brand span").textContent = titles[key][4];
       document.getElementById("footer-app-name").textContent = titles[key][4];
       syncHeaderHeight();
-      if (location.hash) requestAnimationFrame(() => document.getElementById(key).scrollIntoView());
+      if (location.hash) requestAnimationFrame(() => (target || document.getElementById(key)).scrollIntoView());
     }
     new ResizeObserver(syncHeaderHeight).observe(policyHeader);
     addEventListener("hashchange", updateLanguageNav);
